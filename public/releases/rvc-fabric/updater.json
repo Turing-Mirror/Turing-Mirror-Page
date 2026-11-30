@@ -1,14 +1,14 @@
 {
-  "version": "1.8.6",
-  "notes": "- 单行文字超出显示宽度时，末端改为渐隐显示，不再显示省略号；鼠标悬停在文字上可查看全文。\n- 录音时，若所选音频接口无法打开麦克风，会自动切换至同一麦克风的其他接口。\n- 录音失败时，若麦克风被 Windows 隐私设置禁用，可识别该原因并提供开启步骤。\n- 虚拟声卡安装失败时，会单独提示并记录安装程序的退出码。\n- 复制的错误信息会将错误所在行放在开头，内容被截断时仍可保留关键信息。\n- 下载失败时，错误信息会列出各下载源的失败原因，并优先显示主下载源的原因。\n- 每次发生错误时，完整信息会写入软件日志，可在诊断包中按错误编号查找；诊断包新增虚拟声卡的安装状态。",
-  "pub_date": "2026-11-30T11:13:13Z",
+  "version": "1.8.7",
+  "notes": "- 「其他」页新增「API 与 MCP」，可复制 MCP 配置并查看可用功能。\n- 报错的原因和处理步骤改用更容易理解的说法。\n- 「说明」页更名为「帮助」。",
+  "pub_date": "2026-11-30T13:40:27Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.6.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVhWanVFNmVkalFsb2ZvMUpRK2l1dGpuWTg0cGo2cWJNaGw4eHlPYk9TZGR4MW9ROU9ZYkJhTldaU2pGRzJqa3VrY2puZTl5cUVzQjNUQXNQTHd4ZWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM3MTkzCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjguNi5leGUKR0JGTUdjS1RaYjRCdXBOQytqMUpZRTlQcjAyNlZ3UVZKZXRLaGFQVHF3OEo5U29wd0tuTk0rUk1aZm5Wc3dueGJXU3hjN2hLZGFZd1BDTFB3ZXlEQXc9PQo=",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.7.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWFobVdiYnBydG9lTWlqaTRaNFJLZldONHhKdDVqVEt1TUFBQWJBSzlqY0wzZzlPZUQxWFNpRjlHZUdCdzdvTG5Od1kwUlpoZEZTUVJQeUdWMGtxQ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ2MDI3CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjguNy5leGUKY3BvMnBYY3g2K0F1eW52bi9WV2EzV050N2tNdk1CcEd5dUlJWStvVWxsaDMveVZsZnhUSUZjbWhNK0VKOHJ2enFTOTQ2NENwZWk1Z0pHc0hTTWd6QWc9PQo=",
       "urls": [
-        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.6.exe",
-        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/2116b8b91d671edc3ff47802863ed441e9635c58/fabric/setup/RVC-Fabric-Setup-1.8.6.exe"
+        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.7.exe",
+        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/026e795411af388b84dfb90ac001d6894ef8df63/fabric/setup/RVC-Fabric-Setup-1.8.7.exe"
       ]
     }
   }
