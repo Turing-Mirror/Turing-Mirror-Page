@@ -88,7 +88,7 @@ export const rvcFabricProduct = {
   },
   "screenshots": [
     {
-      "src": "/assets/products/rvc-fabric/home.png",
+      "src": "/assets/products/rvc-fabric/home-v2.png",
       "width": 1180,
       "height": 780,
       "alt": {
@@ -97,7 +97,7 @@ export const rvcFabricProduct = {
         "en": "RVC Fabric home screen with voice selection, audio tools and real-time conversion controls.",
         "ja": "RVC Fabric のホーム画面。ボイス選択、音声ツール、リアルタイム変換の操作を表示しています。"
       },
-      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/dd0de24/assets/screenshots/home.png",
+      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/e01b015/assets/screenshots/home.png",
       "caption": {
         "sc": "主界面",
         "tc": "主介面",
@@ -107,7 +107,26 @@ export const rvcFabricProduct = {
       "id": "home"
     },
     {
-      "src": "/assets/products/rvc-fabric/settings.png",
+      "src": "/assets/products/rvc-fabric/audio-v2.png",
+      "width": 1180,
+      "height": 780,
+      "alt": {
+        "sc": "RVC Fabric 音频页，显示音频列表、播放到语音的按钮和波形。",
+        "tc": "RVC Fabric 音訊頁，顯示音訊列表、播放到語音的按鈕和波形。",
+        "en": "RVC Fabric audio screen with the audio list, the play-into-voice button and the waveform.",
+        "ja": "RVC Fabric のオーディオ画面。音声リスト、ボイスへの再生ボタン、波形を表示しています。"
+      },
+      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/e01b015/assets/screenshots/audio.png",
+      "caption": {
+        "sc": "在语音中播放音乐",
+        "tc": "在語音中播放音樂",
+        "en": "Play music into voice chat",
+        "ja": "ボイスチャットで音楽を再生"
+      },
+      "id": "audio"
+    },
+    {
+      "src": "/assets/products/rvc-fabric/settings-v2.png",
       "width": 1180,
       "height": 780,
       "alt": {
@@ -116,7 +135,7 @@ export const rvcFabricProduct = {
         "en": "RVC Fabric settings screen.",
         "ja": "RVC Fabric の設定画面です。"
       },
-      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/dd0de24/assets/screenshots/settings.png",
+      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/e01b015/assets/screenshots/settings.png",
       "caption": {
         "sc": "设备与音频设置",
         "tc": "裝置與音訊設定",
@@ -126,7 +145,7 @@ export const rvcFabricProduct = {
       "id": "settings"
     },
     {
-      "src": "/assets/products/rvc-fabric/misc.png",
+      "src": "/assets/products/rvc-fabric/misc-v2.png",
       "width": 1180,
       "height": 780,
       "alt": {
@@ -135,7 +154,7 @@ export const rvcFabricProduct = {
         "en": "RVC Fabric additional tools screen.",
         "ja": "RVC Fabric のその他の機能の画面です。"
       },
-      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/dd0de24/assets/screenshots/misc.png",
+      "source": "https://github.com/Turing-Mirror/RVC-Fabric/blob/e01b015/assets/screenshots/misc.png",
       "caption": {
         "sc": "其他功能",
         "tc": "其他功能",

@@ -340,7 +340,7 @@ function screenshots(loc, product) {
     )
     .join("\n");
   return `
-        <section class="shots${product.screenshots.length === 1 ? " is-single" : ""}" aria-label="${esc(ui.screenshotsLabel)}" data-close-label="${esc(ui.close)}">
+        <section class="shots${product.screenshots.length === 1 ? " is-single" : product.screenshots.length === 4 ? " is-quad" : ""}" aria-label="${esc(ui.screenshotsLabel)}" data-close-label="${esc(ui.close)}">
 ${shots}
         </section>`;
 }

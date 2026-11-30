@@ -968,6 +968,16 @@ button {
   grid-row: auto;
 }
 
+/* Four screenshots share a two-by-two grid at equal size. */
+.shots.is-quad {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: none;
+}
+
+.shots.is-quad .shot:first-child {
+  grid-row: auto;
+}
+
 .shot img {
   display: block;
   width: 100%;

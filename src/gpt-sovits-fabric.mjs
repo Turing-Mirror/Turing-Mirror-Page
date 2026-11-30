@@ -51,7 +51,7 @@ export const gsvFabricProduct = {
   screenshots: [
     {
       id: "home",
-      src: "/assets/products/gpt-sovits-fabric/home-zh-cn-v2.png",
+      src: "/assets/products/gpt-sovits-fabric/home-zh-cn-v3.png",
       width: 1180,
       height: 780,
       alt: {
@@ -64,7 +64,7 @@ export const gsvFabricProduct = {
     },
     {
       id: "synthesis",
-      src: "/assets/products/gpt-sovits-fabric/synthesis-zh-cn-v2.png",
+      src: "/assets/products/gpt-sovits-fabric/synthesis-zh-cn-v3.png",
       width: 1180,
       height: 780,
       alt: {
