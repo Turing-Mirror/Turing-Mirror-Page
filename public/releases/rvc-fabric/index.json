@@ -18,13 +18,13 @@
         "kind": "setup",
         "package_type": "full_package",
         "released": "261201",
-        "version": "1.8.9",
-        "file": "setup/RVC-Fabric-Setup-1.8.9.exe",
-        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
-        "sha256": "a8eb51326e60cd61766db13ae4d051dbc7c7126895e020be6ce048c91813bc18",
-        "size_bytes": 25637757,
+        "version": "1.9.0",
+        "file": "setup/RVC-Fabric-Setup-1.9.0.exe",
+        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.0.exe",
+        "sha256": "91f08e09ade189fee81cd1243ac4345f067a9098e4108e1ef9408518a89b12a4",
+        "size_bytes": 25646162,
         "channel": "release",
-        "notes": "设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n「让对方听到」一步新增「打开声音设置」按钮。\n下载清单改为优先从官网获取。"
+        "notes": "修复一键配置在设置未保存成功时仍提示完成的问题。\n新手引导中的虚拟声卡输出检测支持新版 VoiceMeeter 与 VB-Cable A+B，并修复持续说话时不出结论、误判无输出的问题。"
       }
     ],
     "gui_patch": [
@@ -34,12 +34,12 @@
         "kind": "gui_patch",
         "package_type": "gui_patch",
         "released": "261201",
-        "version": "1.8.9",
-        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
-        "sha256": "a8eb51326e60cd61766db13ae4d051dbc7c7126895e020be6ce048c91813bc18",
-        "size_bytes": 25637757,
+        "version": "1.9.0",
+        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.0.exe",
+        "sha256": "91f08e09ade189fee81cd1243ac4345f067a9098e4108e1ef9408518a89b12a4",
+        "size_bytes": 25646162,
         "channel": "lfs",
-        "notes": "设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n「让对方听到」一步新增「打开声音设置」按钮。\n下载清单改为优先从官网获取。"
+        "notes": "修复一键配置在设置未保存成功时仍提示完成的问题。\n新手引导中的虚拟声卡输出检测支持新版 VoiceMeeter 与 VB-Cable A+B，并修复持续说话时不出结论、误判无输出的问题。"
       }
     ],
     "engine_core": [
@@ -114,17 +114,17 @@
     ]
   },
   "app": {
-    "version": "1.8.9",
+    "version": "1.9.0",
     "channel": "stable",
     "gui": {
       "package_type": "full_package",
-      "version": "1.8.9",
+      "version": "1.9.0",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
-      "sha256": "a8eb51326e60cd61766db13ae4d051dbc7c7126895e020be6ce048c91813bc18",
-      "size_bytes": 25637757,
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.0.exe",
+      "sha256": "91f08e09ade189fee81cd1243ac4345f067a9098e4108e1ef9408518a89b12a4",
+      "size_bytes": 25646162,
       "min_app_version": "1.3.0",
-      "notes": "设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n「让对方听到」一步新增「打开声音设置」按钮。\n下载清单改为优先从官网获取。"
+      "notes": "修复一键配置在设置未保存成功时仍提示完成的问题。\n新手引导中的虚拟声卡输出检测支持新版 VoiceMeeter 与 VB-Cable A+B，并修复持续说话时不出结论、误判无输出的问题。"
     }
   },
   "community": {

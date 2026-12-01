@@ -1,14 +1,14 @@
 {
-  "version": "1.8.9",
-  "notes": "- 设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n- 新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n- 「让对方听到」一步新增「打开声音设置」按钮。\n- 下载清单改为优先从官网获取。",
-  "pub_date": "2026-12-01T03:24:48Z",
+  "version": "1.9.0",
+  "notes": "- 修复一键配置在设置未保存成功时仍提示完成的问题。\n- 新手引导中的虚拟声卡输出检测支持新版 VoiceMeeter 与 VB-Cable A+B，并修复持续说话时不出结论、误判无输出的问题。",
+  "pub_date": "2026-12-01T04:20:43Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVJheUZodU1iOGlnTmRWSHpvaHgrb09uS296MGxTV0RCZ1pHN01sZmRIZ0dwT2pmWWE4SVQ4T1FDNUw2MENEejdtUld6RW1lMnd0YTRQU3BUM1NwSXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk1NDg4CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjguOS5leGUKTjc2dkd4eGxCWlhrU21zRUVTYVQvbGZnV2dJV1VvbTJEeTk0Zjd2L2twRnQzSGZoMC9XQVRnUEV4UGFBZFRndStMT1dHTUVWN2lQTTllck5xZUNiQWc9PQo=",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVkzcmpVN1hkdlVhRm4rRkRBRnlWMllMbmZPZ2ZkVnJQRnk2SmR4bWdFWEpkM3c3cGcyS29rTy9nbUlMdFdEZ3Btdkxiand6dWJ2ZDVBdnhEM21TYlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk4ODQzCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMC5leGUKRDFmOWx5cDZZdDZDc3pZc2s3NUJ5R09ubzRXa2w1U2pGWUgyTkk1UHY4a1o5VTZQd3ljcFVkZm8xOWdjL0FYc3lzMmdJRDdZODR2Y04xR2xMdHVnRGc9PQo=",
       "urls": [
-        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
-        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/71833642f55ee8888be9831401216bd092c6a839/fabric/setup/RVC-Fabric-Setup-1.8.9.exe"
+        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.0.exe",
+        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/6527b0efeb9f64307cc3ef0adce8fc9c04dd384f/fabric/setup/RVC-Fabric-Setup-1.9.0.exe"
       ]
     }
   }
