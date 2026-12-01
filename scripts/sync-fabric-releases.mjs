@@ -5,10 +5,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const PRODUCTS = {
   'rvc-fabric': {
-    source: { url: 'https://cnb.cool/Turing-Mirror/RVC-Fabric-Releases/-/git/raw/main/' },
-    legacySetupBase: 'https://cnb.cool/Turing-Mirror/RVC-Fabric-Releases/-/releases/download/setup/',
+    source: { directory: fileURLToPath(new URL('../../RVC-Fabric-Releases/', import.meta.url)) },
     setupName: version => `RVC-Fabric-Setup-${version}.exe`,
     syncAppJson: true,
+    syncIndexJson: true,
   },
   'gpt-sovits-fabric': {
     source: { directory: fileURLToPath(new URL('../../GPT-SoVITS-Fabric-Releases/', import.meta.url)) },
@@ -53,9 +53,7 @@ async function readJson(source, name) {
 function setupUrl(slug, product, version, actual) {
   const filename = encodeURIComponent(product.setupName(version));
   const target = `https://cdn.turingmirror.com/f/${slug}/${filename}`;
-  // The remote RVC catalog can still contain the pre-migration address.
-  // Only its exact product/version URL is migrated; arbitrary URLs are rejected.
-  if (actual !== target && (!product.legacySetupBase || actual !== product.legacySetupBase + filename)) {
+  if (actual !== target) {
     throw new Error('The installer URL does not match the versioned Cloudflare Setup.');
   }
   return target;
