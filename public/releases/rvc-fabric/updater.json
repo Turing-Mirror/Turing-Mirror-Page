@@ -1,14 +1,14 @@
 {
-  "version": "1.8.8",
-  "notes": "- 引擎资源、附加资源与角色包支持同时下载，且每项下载任务均可单独取消。\n- 下载期间切换至其他页面时，左下角悬浮球将展示全部下载任务及进度，并支持在其中逐项取消。\n- 未选择音色即开启变声时，会直接提示选择音色，并可一键打开音色列表。",
-  "pub_date": "2026-11-30T18:57:51Z",
+  "version": "1.8.9",
+  "notes": "- 设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n- 新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n- 「让对方听到」一步新增「打开声音设置」按钮。\n- 下载清单改为优先从官网获取。",
+  "pub_date": "2026-12-01T03:24:48Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.8.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVNRTHZzQkJoNU1scGFUdWZneXBScGlvb3M0RE1vK2JIZnVIQ1NQejFmcTAwY3VhMDVVOFBmZGhaM3dGUXd0Tyt4QUhQVU9nOUFqQ3BydTVIWlZabWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY1MDcxCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjguOC5leGUKcjhrdWR2WWwxWFM2YmFqeXl2aHFtM0RUVlVidjk3NWN0NGZaN1pQdGtvU21BLzd4amMvY0xBMG1vZTBjdlczTmFkQVo4dk44cjcwWGFQKzErN0ZnQ0E9PQo=",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVJheUZodU1iOGlnTmRWSHpvaHgrb09uS296MGxTV0RCZ1pHN01sZmRIZ0dwT2pmWWE4SVQ4T1FDNUw2MENEejdtUld6RW1lMnd0YTRQU3BUM1NwSXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDk1NDg4CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjguOS5leGUKTjc2dkd4eGxCWlhrU21zRUVTYVQvbGZnV2dJV1VvbTJEeTk0Zjd2L2twRnQzSGZoMC9XQVRnUEV4UGFBZFRndStMT1dHTUVWN2lQTTllck5xZUNiQWc9PQo=",
       "urls": [
-        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.8.exe",
-        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/ea2add0461bc7e5eca7d54cb37d6e4cffd8987c0/fabric/setup/RVC-Fabric-Setup-1.8.8.exe"
+        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
+        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/71833642f55ee8888be9831401216bd092c6a839/fabric/setup/RVC-Fabric-Setup-1.8.9.exe"
       ]
     }
   }

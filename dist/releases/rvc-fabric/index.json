@@ -13,33 +13,33 @@
   "packages": {
     "setup": [
       {
-        "id": "setup-261130",
+        "id": "setup-261201",
         "name": "RVC Fabric Setup",
         "kind": "setup",
         "package_type": "full_package",
-        "released": "261130",
-        "version": "1.8.8",
-        "file": "setup/RVC-Fabric-Setup-1.8.8.exe",
-        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.8.exe",
-        "sha256": "a69102e1684e91fb3deae1cddfc0f8d67081b4b33dea0283dc88374d72f12cbf",
-        "size_bytes": 25625310,
+        "released": "261201",
+        "version": "1.8.9",
+        "file": "setup/RVC-Fabric-Setup-1.8.9.exe",
+        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
+        "sha256": "a8eb51326e60cd61766db13ae4d051dbc7c7126895e020be6ce048c91813bc18",
+        "size_bytes": 25637757,
         "channel": "release",
-        "notes": "引擎资源、附加资源与角色包支持同时下载，且每项下载任务均可单独取消。\n下载期间切换至其他页面时，左下角悬浮球将展示全部下载任务及进度，并支持在其中逐项取消。\n未选择音色即开启变声时，会直接提示选择音色，并可一键打开音色列表。"
+        "notes": "设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n「让对方听到」一步新增「打开声音设置」按钮。\n下载清单改为优先从官网获取。"
       }
     ],
     "gui_patch": [
       {
-        "id": "gui-261130",
+        "id": "gui-261201",
         "name": "RVC Fabric GUI Patch",
         "kind": "gui_patch",
         "package_type": "gui_patch",
-        "released": "261130",
-        "version": "1.8.8",
-        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.8.exe",
-        "sha256": "a69102e1684e91fb3deae1cddfc0f8d67081b4b33dea0283dc88374d72f12cbf",
-        "size_bytes": 25625310,
+        "released": "261201",
+        "version": "1.8.9",
+        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
+        "sha256": "a8eb51326e60cd61766db13ae4d051dbc7c7126895e020be6ce048c91813bc18",
+        "size_bytes": 25637757,
         "channel": "lfs",
-        "notes": "引擎资源、附加资源与角色包支持同时下载，且每项下载任务均可单独取消。\n下载期间切换至其他页面时，左下角悬浮球将展示全部下载任务及进度，并支持在其中逐项取消。\n未选择音色即开启变声时，会直接提示选择音色，并可一键打开音色列表。"
+        "notes": "设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n「让对方听到」一步新增「打开声音设置」按钮。\n下载清单改为优先从官网获取。"
       }
     ],
     "engine_core": [
@@ -114,17 +114,17 @@
     ]
   },
   "app": {
-    "version": "1.8.8",
+    "version": "1.8.9",
     "channel": "stable",
     "gui": {
       "package_type": "full_package",
-      "version": "1.8.8",
+      "version": "1.8.9",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.8.exe",
-      "sha256": "a69102e1684e91fb3deae1cddfc0f8d67081b4b33dea0283dc88374d72f12cbf",
-      "size_bytes": 25625310,
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.8.9.exe",
+      "sha256": "a8eb51326e60cd61766db13ae4d051dbc7c7126895e020be6ce048c91813bc18",
+      "size_bytes": 25637757,
       "min_app_version": "1.3.0",
-      "notes": "引擎资源、附加资源与角色包支持同时下载，且每项下载任务均可单独取消。\n下载期间切换至其他页面时，左下角悬浮球将展示全部下载任务及进度，并支持在其中逐项取消。\n未选择音色即开启变声时，会直接提示选择音色，并可一键打开音色列表。"
+      "notes": "设置页的「自动配置」改为「一键配置」：未安装虚拟声卡时先完成安装，再自动选好音频接口、输入、输出和监听设备。\n新手引导的第一步改为一键配置；「试听变声」一步新增监听开关和虚拟声卡输出电平，可直接确认对方能否收到变声。\n「让对方听到」一步新增「打开声音设置」按钮。\n下载清单改为优先从官网获取。"
     }
   },
   "community": {
