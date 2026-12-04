@@ -11,22 +11,26 @@
   ],
   "note": "由 scripts/build_catalog.py 从 catalog/sources.json 编译，勿手改",
   "app": {
-    "name": "GPT-SoVITS-Fabric-Setup-1.0.10.exe",
-    "version": "1.0.10",
+    "name": "GPT-SoVITS-Fabric-Setup-1.1.0.exe",
+    "version": "1.1.0",
     "channel": "release",
-    "size_bytes": 26705796,
-    "sha256": "5b53ad28d6e8c696ecffb0186382195586167df38e9a647848a909006520717f",
+    "size_bytes": 27358467,
+    "sha256": "d84da293022bab9bcc396a9e58ae0f3177e01bd1a1eb8340f46780df13d61af2",
     "urls": [
-      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.0.10.exe"
+      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.0.exe"
     ],
     "gui": {
       "package_type": "full_package",
-      "version": "1.0.10",
+      "version": "1.1.0",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.0.10.exe",
-      "sha256": "5b53ad28d6e8c696ecffb0186382195586167df38e9a647848a909006520717f",
-      "size_bytes": 26705796,
-      "notes": "引擎资源、附加资源、Vulkan 资源与角色包支持同时下载，且每项下载任务均可单独取消。\n下载期间切换至其他页面时，左下角悬浮球将展示全部下载任务及进度，并支持在其中逐项取消。"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.0.exe",
+      "sha256": "d84da293022bab9bcc396a9e58ae0f3177e01bd1a1eb8340f46780df13d61af2",
+      "size_bytes": 27358467,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREVZdEhzVUpIdTFocWRSWGtGWmlNaHBhYmhLU1phM3RnL0t0WTFEYWFTQlA4Y2JWNjdZSVUyUFprTU9Lazg5RGh2SHg3bHFjOUEzMUN6R0xPc2hwb3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MTE2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjAuZXhlCjdBQ2F2T2piYlhYUDBMSndaeEo1K2JNZWN1S1Fla2lzTml5eDVxbXZaVGZyL0tmRGJNNmpDZ0JMbWNlRm82Q0s4OGFlczVBWkVNS1IvM2RvK0lmcURnPT0K",
+      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.0\",\"package_type\":\"full_package\",\"sha256\":\"d84da293022bab9bcc396a9e58ae0f3177e01bd1a1eb8340f46780df13d61af2\",\"min_app_version\":\"0.0.0\"}\n",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE5rWnJYNHRKRVpqSDdHWVhxVVZNSUZCN0J4MEo3QWJ4Tk5DTGI5bnhSNnNXU0lTWFNpMFZWMzl0ZkpKeUtSdGRYZHZEVlJNZXFHSTF6cUtHN2pTalFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MTE3CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjAuZXhlLm1hbmlmZXN0Lmpzb24KLytzUmY3U1pubE9ORUsxelNTK3Y5SjlIYjdVWHRVbmRja1dPWlJuRm9FTjZxRFV1NmFNMmpsTUI3cmFRYWlZMEpIcDRicnlOTS9LRVROQ3EzWmUxRFE9PQo=",
+      "min_app_version": "0.0.0",
+      "notes": "新增「局域网访问」。在「其他」页开启并添加设备后，同一局域网内的手机、平板或电脑可以在浏览器中使用本软件。此功能默认关闭，设备须先配对，同一时间只有一台设备可以操作。\n在手机和平板的浏览器中，界面按屏幕宽度调整布局。\n社区「我的发布」新增「总览」和「待办」，集中显示需要处理的发布。\n社区和第三方角色包的封面保存在角色文件夹中，离线时也能显示。\n报错显示在出错的位置。列表中的某一项出错时，该行显示简要原因，可展开查看详情。\n后台返回的提示和运行环境名称按界面语言显示。\n首次提交反馈时的说明可以立即确认，不再需要等待 5 秒。\n加强模型文件、更新包和本机接口的安全检查。更新包须通过发布者签名验证后才会安装。"
     }
   },
   "engine_core": {
