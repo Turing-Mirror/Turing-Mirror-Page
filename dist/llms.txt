@@ -1,14 +1,14 @@
-# Turing Mirror (图灵镜)
+# Project TRM
 
 > Touching the setsuna, reaching the future.
 
-Turing Mirror (Chinese: 图灵镜, Traditional: 圖靈鏡, Japanese: チューリングミラー) — official website. All products below are free. The site is available in Simplified Chinese (https://www.turingmirror.com/), Traditional Chinese, English (https://www.turingmirror.com/en/) and Japanese.
+Project TRM official website. All products below are free. The site is available in Simplified Chinese (https://www.turingmirror.com/), Traditional Chinese, English (https://www.turingmirror.com/en/) and Japanese.
 
 ## Products
 
 ### RVC Fabric
 
-RVC Fabric is a free, open-source Windows application developed by Turing Mirror. Change your voice and play music or sound effects in QQ, Discord and in-game voice chat, or mix your voice with backing tracks during a live stream. Its soundboard supports audio clips and hotkeys, alongside voice model management, vocal separation and model training.
+RVC Fabric is a free, open-source Windows application developed by Project TRM. Change your voice and play music or sound effects in QQ, Discord and in-game voice chat, or mix your voice with backing tracks during a live stream. Its soundboard supports audio clips and hotkeys, alongside voice model management, vocal separation and model training.
 
 - Platform: Windows desktop application
 - Supports Windows 10 and Windows 11. Download the required runtime and models before first use.
@@ -22,13 +22,13 @@ RVC Fabric is a free, open-source Windows application developed by Turing Mirror
 - Soundboard for voice chat and games: Play music, sound effects or selected clips into voice chat alongside your converted microphone audio, with overlapping playback, looping, separate volume control and global hotkeys.
 - Audio effects: Includes a noise gate, compressor and 5-band parametric EQ, with presets and individual adjustments.
 - Voices & presets: The voice library supports associated .index files and lets you save, import and export parameter presets.
-- Community voice store: Download voice models from Turing Mirror and third-party sources, track progress and resume interrupted downloads.
+- Community voice store: Download voice models from TRM and third-party sources, track progress and resume interrupted downloads.
 - Audio toolbox: Provides vocal separation, text-to-speech and voice training tools. The training workflow covers audio slicing, pitch and feature extraction, model training and index export.
 - Automatic acceleration: Supports NVIDIA CUDA and DirectML acceleration for AMD and Intel GPUs. Setup detects hardware and configures the corresponding runtime.
 
 ### GPT-SoVITS Fabric
 
-GPT-SoVITS Fabric is an open-source desktop application from Turing Mirror based on GPT-SoVITS. It brings text-to-speech, character audio, annotation review, vocal separation and model training into one workspace.
+GPT-SoVITS Fabric is an open-source desktop application from Project TRM based on GPT-SoVITS. It brings text-to-speech, character audio, annotation review, vocal separation and model training into one workspace.
 
 - Platform: Windows desktop application
 - 
@@ -69,9 +69,9 @@ Mirror-Test offers browser-based quizzes about anime, GalGames and girls’ band
 - GalGame destined-route test: Which destined route would you end up on?
 - Band-TI girls' band character test: 20 questions drawn from a pool of 100, covering 67 characters, 8 series and 14 bands.
 
-### Turing Mirror UI / 图灵镜 UI / TRM UI
+### TRM UI
 
-TRM UI provides consistent components, colors and interaction rules for Turing Mirror desktop apps. The gallery demonstrates the components and explains interaction, writing and motion. The component package connects to the project’s existing language and theme settings.
+TRM UI provides consistent components, colors and interaction rules for TRM desktop apps. The gallery demonstrates the components and explains interaction, writing and motion. The component package connects to the project’s existing language and theme settings.
 
 - Platform: Shared components for developers
 - The gallery runs in a browser. Building the Tauri desktop application requires Rust.

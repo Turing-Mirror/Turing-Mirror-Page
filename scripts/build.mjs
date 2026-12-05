@@ -73,11 +73,11 @@ ${product.screenshots.map((shot) => `- Official screenshot: ${absolute(shot.src)
 ${product.features.map((feature) => `- ${t(feature.title, en)}: ${t(feature.body, en)}`).join("\n")}`;
   }).join("\n\n");
 
-  return `# Turing Mirror (图灵镜)
+  return `# Project TRM
 
 > ${TAGLINE}
 
-Turing Mirror (Chinese: 图灵镜, Traditional: 圖靈鏡, Japanese: チューリングミラー) — official website. All products below are free. The site is available in Simplified Chinese (${absolute(homePath(sc))}), Traditional Chinese, English (${absolute(homePath(en))}) and Japanese.
+Project TRM official website. All products below are free. The site is available in Simplified Chinese (${absolute(homePath(sc))}), Traditional Chinese, English (${absolute(homePath(en))}) and Japanese.
 
 ## Products
 

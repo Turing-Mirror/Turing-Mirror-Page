@@ -48,8 +48,8 @@ function organization() {
   return {
     "@type": "Organization",
     "@id": `${SITE_URL}/#organization`,
-    name: "Turing Mirror",
-    alternateName: ["图灵镜", "圖靈鏡", "チューリングミラー"],
+    name: "Project TRM",
+    alternateName: ["TRM"],
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/favicon.svg`,
     slogan: TAGLINE,
