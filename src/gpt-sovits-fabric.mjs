@@ -28,10 +28,10 @@ export const gsvFabricProduct = {
     ja: "参照音声から音声を生成し、キャラクターの声を管理できます。素材の整理とモデル学習もローカルで行えます。"
   },
   intro: {
-    sc: "GPT-SoVITS Fabric 是图灵镜基于 GPT-SoVITS 开发的开源桌面软件。可将文本合成为语音，并在同一界面管理角色音频、校对标注、分离人声和训练模型。",
-    tc: "GPT-SoVITS Fabric 是圖靈鏡基於 GPT-SoVITS 開發的開源桌面軟體。可將文字合成為語音，並在同一介面管理角色音訊、校對標註、分離人聲與訓練模型。",
-    en: "GPT-SoVITS Fabric is an open-source desktop application from Turing Mirror based on GPT-SoVITS. It brings text-to-speech, character audio, annotation review, vocal separation and model training into one workspace.",
-    ja: "GPT-SoVITS Fabric は Turing Mirror が GPT-SoVITS をもとに開発したオープンソースのデスクトップアプリです。音声合成、キャラクター音声の管理、アノテーションの確認、ボーカル分離、モデル学習を一つの画面で行えます。"
+    sc: "GPT-SoVITS Fabric 是 Project TRM 基于 GPT-SoVITS 开发的开源桌面软件。可将文本合成为语音，并在同一界面管理角色音频、校对标注、分离人声和训练模型。",
+    tc: "GPT-SoVITS Fabric 是 Project TRM 基於 GPT-SoVITS 開發的開源桌面軟體。可將文字合成為語音，並在同一介面管理角色音訊、校對標註、分離人聲與訓練模型。",
+    en: "GPT-SoVITS Fabric is an open-source desktop application from Project TRM based on GPT-SoVITS. It brings text-to-speech, character audio, annotation review, vocal separation and model training into one workspace.",
+    ja: "GPT-SoVITS Fabric は Project TRM が GPT-SoVITS をもとに開発したオープンソースのデスクトップアプリです。音声合成、キャラクター音声の管理、アノテーションの確認、ボーカル分離、モデル学習を一つの画面で行えます。"
   },
   schema: {
     applicationCategory: "MultimediaApplication",

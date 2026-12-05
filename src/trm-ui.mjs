@@ -26,12 +26,12 @@ export const demoCopy = {
   ]
 };
 export const trmUiProduct = {
-  slug: 'trm-ui', name: l('图灵镜 UI', '圖靈鏡 UI', 'Turing Mirror UI', 'チューリングミラー UI'), altName: { sc: 'TRM UI' },
+  slug: 'trm-ui', name: l('TRM UI', 'TRM UI', 'TRM UI', 'TRM UI'), altName: { sc: 'TRM UI' },
   meta: l('面向开发者的共享组件库', '供開發者使用的共用元件庫', 'Shared components for developers', '開発者向けの共通コンポーネント'),
   pageMeta: l('适用于 React 项目', '適用於 React 專案', 'For React projects', 'React プロジェクト向け'),
-  summary: l('图灵镜桌面应用共用的组件库与设计系统，提供交互示例、八种语言和可选的 Tauri 桌面壳。', '圖靈鏡桌面應用程式共用的元件庫與設計系統，提供互動範例、八種語言和可選的 Tauri 桌面殼。', 'Shared components and a design system for Turing Mirror desktop apps, with interactive examples, eight languages and an optional Tauri shell.', 'チューリングミラーのデスクトップアプリで共有するコンポーネントとデザインシステムです。操作例、8 言語、任意で利用できる Tauri シェルを備えています。'),
+  summary: l('TRM 桌面应用共用的组件库与设计系统，提供交互示例、八种语言和可选的 Tauri 桌面壳。', 'TRM 桌面應用程式共用的元件庫與設計系統，提供互動範例、八種語言和可選的 Tauri 桌面殼。', 'Shared components and a design system for TRM desktop apps, with interactive examples, eight languages and an optional Tauri shell.', 'Project TRM のデスクトップアプリで共有するコンポーネントとデザインシステムです。操作例、8 言語、任意で利用できる Tauri シェルを備えています。'),
   lead: l('共享组件库与设计系统', '共用元件庫與設計系統', 'Shared components and design system', '共通コンポーネントとデザインシステム'),
-  intro: l('TRM UI 为图灵镜桌面应用提供统一的组件、配色与交互约定。组件画廊展示实际效果，并提供交互、文案和动效的使用说明。组件包可接入项目已有的语言与主题设置。', 'TRM UI 為圖靈鏡桌面應用程式提供一致的元件、配色與互動規則。元件畫廊展示實際效果，並提供互動、文案和動效的使用說明。元件套件可接入專案既有的語言與佈景設定。', 'TRM UI provides consistent components, colors and interaction rules for Turing Mirror desktop apps. The gallery demonstrates the components and explains interaction, writing and motion. The component package connects to the project’s existing language and theme settings.', 'TRM UI はチューリングミラーのデスクトップアプリに共通のコンポーネント、配色、操作規則を提供します。ギャラリーでは実際の動作と、操作、文章、モーションの使い方を確認できます。パッケージを既存の言語設定やテーマに接続できます。'),
+  intro: l('TRM UI 为 TRM 桌面应用提供统一的组件、配色与交互约定。组件画廊展示实际效果，并提供交互、文案和动效的使用说明。组件包可接入项目已有的语言与主题设置。', 'TRM UI 為 TRM 桌面應用程式提供一致的元件、配色與互動規則。元件畫廊展示實際效果，並提供互動、文案和動效的使用說明。元件套件可接入專案既有的語言與佈景設定。', 'TRM UI provides consistent components, colors and interaction rules for TRM desktop apps. The gallery demonstrates the components and explains interaction, writing and motion. The component package connects to the project’s existing language and theme settings.', 'TRM UI は Project TRM のデスクトップアプリに共通のコンポーネント、配色、操作規則を提供します。ギャラリーでは実際の動作と、操作、文章、モーションの使い方を確認できます。パッケージを既存の言語設定やテーマに接続できます。'),
   schema: { applicationCategory: 'DeveloperApplication', operatingSystem: 'Web browser; optional Windows desktop shell', license: 'https://opensource.org/license/mit' },
   actions: [
     { href: 'https://github.com/Turing-Mirror/TRM-UI', primary: true, external: true, label: l('查看项目', '檢視專案', 'View project', 'プロジェクトを見る') },

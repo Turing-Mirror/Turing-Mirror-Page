@@ -30,10 +30,10 @@ export const rvcFabricProduct = {
     "ja": "Windows 向けリアルタイムボイスチェンジャー・サウンドボード"
   },
   "intro": {
-    "sc": "RVC Fabric 是图灵镜开发的免费开源 Windows 软件，可在 QQ、Discord 和游戏语音中实时变声、播放音乐和音效，也可在直播中混合人声与伴奏。内置音频库支持片段管理与快捷键播放，并提供音色模型管理、人声分离和模型训练。",
-    "tc": "RVC Fabric 是圖靈鏡開發的免費開源 Windows 軟體，可在 QQ、Discord 和遊戲語音中即時變聲、播放音樂和音效，也可在直播中混合人聲與伴奏。內建音訊庫支援片段管理與快捷鍵播放，並提供音色模型管理、人聲分離和模型訓練。",
-    "en": "RVC Fabric is a free, open-source Windows application developed by Turing Mirror. Change your voice and play music or sound effects in QQ, Discord and in-game voice chat, or mix your voice with backing tracks during a live stream. Its soundboard supports audio clips and hotkeys, alongside voice model management, vocal separation and model training.",
-    "ja": "RVC Fabric は Turing Mirror が開発する無料のオープンソース Windows アプリです。QQ、Discord、ゲーム内のボイスチャットで声を変えたり、音楽や効果音を流したりでき、配信では声と伴奏をミックスできます。音声ライブラリでのクリップ管理とショートカット再生に加え、ボイスモデル管理、ボーカル分離、モデル学習にも対応しています。"
+    "sc": "RVC Fabric 是 Project TRM 开发的免费开源 Windows 软件，可在 QQ、Discord 和游戏语音中实时变声、播放音乐和音效，也可在直播中混合人声与伴奏。内置音频库支持片段管理与快捷键播放，并提供音色模型管理、人声分离和模型训练。",
+    "tc": "RVC Fabric 是 Project TRM 開發的免費開源 Windows 軟體，可在 QQ、Discord 和遊戲語音中即時變聲、播放音樂和音效，也可在直播中混合人聲與伴奏。內建音訊庫支援片段管理與快捷鍵播放，並提供音色模型管理、人聲分離和模型訓練。",
+    "en": "RVC Fabric is a free, open-source Windows application developed by Project TRM. Change your voice and play music or sound effects in QQ, Discord and in-game voice chat, or mix your voice with backing tracks during a live stream. Its soundboard supports audio clips and hotkeys, alongside voice model management, vocal separation and model training.",
+    "ja": "RVC Fabric は Project TRM が開発する無料のオープンソース Windows アプリです。QQ、Discord、ゲーム内のボイスチャットで声を変えたり、音楽や効果音を流したりでき、配信では声と伴奏をミックスできます。音声ライブラリでのクリップ管理とショートカット再生に加え、ボイスモデル管理、ボーカル分離、モデル学習にも対応しています。"
   },
   "schema": {
     "applicationCategory": "MultimediaApplication",
@@ -41,8 +41,8 @@ export const rvcFabricProduct = {
     "license": "https://opensource.org/licenses/MIT",
     "downloadUrl": "https://cdn.turingmirror.com/d/rvc-fabric-setup",
     "screenshotRights": {
-      "creditText": "Turing Mirror",
-      "copyrightNotice": "© Turing Mirror",
+      "creditText": "Project TRM",
+      "copyrightNotice": "© Project TRM",
       "license": "https://github.com/Turing-Mirror/Turing-Mirror-Page/blob/main/docs/brand-assets.md",
       "acquireLicensePath": "/en/#reach-label"
     }
@@ -229,10 +229,10 @@ export const rvcFabricProduct = {
         "ja": "コミュニティボイスストア"
       },
       "body": {
-        "sc": "可从图灵镜和第三方来源获取音色模型，支持下载进度管理与中断后继续下载。",
-        "tc": "可從圖靈鏡和第三方來源取得音色模型，支援下載進度管理與中斷後繼續下載。",
-        "en": "Download voice models from Turing Mirror and third-party sources, track progress and resume interrupted downloads.",
-        "ja": "Turing Mirror とサードパーティの配布元からボイスモデルを取得できます。進捗の確認と中断したダウンロードの再開に対応しています。"
+        "sc": "可从 TRM 和第三方来源获取音色模型，支持下载进度管理与中断后继续下载。",
+        "tc": "可從 TRM 和第三方來源取得音色模型，支援下載進度管理與中斷後繼續下載。",
+        "en": "Download voice models from TRM and third-party sources, track progress and resume interrupted downloads.",
+        "ja": "TRM とサードパーティの配布元からボイスモデルを取得できます。進捗の確認と中断したダウンロードの再開に対応しています。"
       }
     },
     {
