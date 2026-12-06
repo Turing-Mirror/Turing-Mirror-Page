@@ -8,26 +8,26 @@
   ],
   "note": "由 scripts/build_catalog.py 从 catalog/sources.json 编译，勿手改",
   "app": {
-    "name": "GPT-SoVITS-Fabric-Setup-1.1.0.exe",
-    "version": "1.1.0",
+    "name": "GPT-SoVITS-Fabric-Setup-1.1.1.exe",
+    "version": "1.1.1",
     "channel": "release",
-    "size_bytes": 27358467,
-    "sha256": "d84da293022bab9bcc396a9e58ae0f3177e01bd1a1eb8340f46780df13d61af2",
+    "size_bytes": 27395202,
+    "sha256": "acfc78fd77755fc588968eafcd3ac8073159665c0f4f59cde8713bb66ffae50c",
     "urls": [
-      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.0.exe"
+      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.1.exe"
     ],
     "gui": {
       "package_type": "full_package",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.0.exe",
-      "sha256": "d84da293022bab9bcc396a9e58ae0f3177e01bd1a1eb8340f46780df13d61af2",
-      "size_bytes": 27358467,
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREVZdEhzVUpIdTFocWRSWGtGWmlNaHBhYmhLU1phM3RnL0t0WTFEYWFTQlA4Y2JWNjdZSVUyUFprTU9Lazg5RGh2SHg3bHFjOUEzMUN6R0xPc2hwb3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MTE2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjAuZXhlCjdBQ2F2T2piYlhYUDBMSndaeEo1K2JNZWN1S1Fla2lzTml5eDVxbXZaVGZyL0tmRGJNNmpDZ0JMbWNlRm82Q0s4OGFlczVBWkVNS1IvM2RvK0lmcURnPT0K",
-      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.0\",\"package_type\":\"full_package\",\"sha256\":\"d84da293022bab9bcc396a9e58ae0f3177e01bd1a1eb8340f46780df13d61af2\",\"min_app_version\":\"0.0.0\"}\n",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE5rWnJYNHRKRVpqSDdHWVhxVVZNSUZCN0J4MEo3QWJ4Tk5DTGI5bnhSNnNXU0lTWFNpMFZWMzl0ZkpKeUtSdGRYZHZEVlJNZXFHSTF6cUtHN2pTalFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MTE3CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjAuZXhlLm1hbmlmZXN0Lmpzb24KLytzUmY3U1pubE9ORUsxelNTK3Y5SjlIYjdVWHRVbmRja1dPWlJuRm9FTjZxRFV1NmFNMmpsTUI3cmFRYWlZMEpIcDRicnlOTS9LRVROQ3EzWmUxRFE9PQo=",
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.1.exe",
+      "sha256": "acfc78fd77755fc588968eafcd3ac8073159665c0f4f59cde8713bb66ffae50c",
+      "size_bytes": 27395202,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRER3ZVlub0Y3WTlHSFN4a0RDUXI3RFFjUGdUVU9xZS9IdTBrclY4d0FaQUZWUFI3d1RxRTc5UFFsZEJrclB0ckd6YXllT25USmo2eWE1MUxycWNDR1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTIzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjEuZXhlClgreENkTXZIZllmeHkzTjJzSVNkM1ZxZWdFSnZ6cG9sWVg4aWUwWUlWT2JYZUM3L1NYZHcreWlzN0RzZHNrQXUrUXMzeU5rU3dsUm1KMnhJMS83b0JBPT0K",
+      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.1\",\"package_type\":\"full_package\",\"sha256\":\"acfc78fd77755fc588968eafcd3ac8073159665c0f4f59cde8713bb66ffae50c\",\"min_app_version\":\"0.0.0\"}\n",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRER2WVBOdGdFc2l6SHNFS2FhT2R5YUZ3MCt4VTFBTEdyUnVaMjRDcXNDZGk3Q1Bnd1hHMEtEWHpkUFhKV25ka1M3SVJhWE04N2JYclFReDdmYS80OXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTI0CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjEuZXhlLm1hbmlmZXN0Lmpzb24KSXU2OWtEd0IyYkVRZ0xoYlhuMCtGc1ZRSTZoOEVoa0Q4ejRFRkJha2JjOGtmclFzYXdBTzNpdHRmaStsQkQ5aXZuczQ2bUNXOUtRbEVxaUhpaXAxQ2c9PQo=",
       "min_app_version": "0.0.0",
-      "notes": "新增「局域网访问」。在「其他」页开启并添加设备后，同一局域网内的手机、平板或电脑可以在浏览器中使用本软件。此功能默认关闭，设备须先配对，同一时间只有一台设备可以操作。\n在手机和平板的浏览器中，界面按屏幕宽度调整布局。\n社区「我的发布」新增「总览」和「待办」，集中显示需要处理的发布。\n社区和第三方角色包的封面保存在角色文件夹中，离线时也能显示。\n报错显示在出错的位置。列表中的某一项出错时，该行显示简要原因，可展开查看详情。\n后台返回的提示和运行环境名称按界面语言显示。\n首次提交反馈时的说明可以立即确认，不再需要等待 5 秒。\n加强模型文件、更新包和本机接口的安全检查。更新包须通过发布者签名验证后才会安装。"
+      "notes": "登录授权页显示 GPT-SoVITS Fabric 名称。已登录的用户无需重新登录。\n运行环境、底模包、运行库和附加模型只从官网清单给出的地址下载。\n语言名称只显示语言，不显示地区。\n投稿封面上限改为 1 MB。\n修正多语言界面中关注提示的译文。"
     }
   },
   "engine_core": {

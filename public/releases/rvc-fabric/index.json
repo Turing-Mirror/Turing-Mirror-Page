@@ -9,33 +9,33 @@
   "packages": {
     "setup": [
       {
-        "id": "setup-261205",
+        "id": "setup-261206",
         "name": "RVC Fabric Setup",
         "kind": "setup",
         "package_type": "full_package",
-        "released": "261205",
-        "version": "1.9.1",
-        "file": "setup/RVC-Fabric-Setup-1.9.1.exe",
-        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.1.exe",
-        "sha256": "a1634a2839b1186fc711cc72d0f306437947ab55d06182645b01b0bc54f5e6d1",
-        "size_bytes": 26712824,
+        "released": "261206",
+        "version": "1.9.2",
+        "file": "setup/RVC-Fabric-Setup-1.9.2.exe",
+        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.2.exe",
+        "sha256": "46707ea680149200c14fce4634c1c4d97cb91291278da8d2f2c326e4426fc12f",
+        "size_bytes": 26771280,
         "channel": "release",
-        "notes": "新增「仅本人声音」：保留靠近麦克风的本人声音，抑制远处的人声和环境混响，延迟约增加 32 毫秒。模型在附加资源中下载。\n音频页改版：试听支持循环播放和音量调节，监听音量与混音音量分开设置，切换设备后播放位置保持不变。\n设置页改用分类筛选，新增搜索和致谢。\n手机配对区域显示每台手机是否在线、由哪台手机控制，并可收回控制。\n安装、音频工具和社区任务的后台下载进度显示在左下角。\n投稿页新增总览。\n报错的位置和形式统一，后台提示支持全部 8 种语言。\n加强模型加载、退出登录和压缩包读取的安全性。\n修复部分分离模型和 HuBERT 在内置运行环境中无法加载的问题。"
+        "notes": "修复「仅本人声音」模型在附加资源中不显示的问题。实时处理类模型归入实时分类。\n底栏只在引擎资源齐全时显示「引擎就绪」。\n登录授权页显示 RVC Fabric 名称。已登录的用户无需重新登录。\n运行环境、引擎资源和附加模型只从官网清单给出的地址下载。\n官方音色封面改由社区提供。\n语言名称只显示语言，不显示地区。\n投稿封面上限改为 1 MB。"
       }
     ],
     "gui_patch": [
       {
-        "id": "gui-261205",
+        "id": "gui-261206",
         "name": "RVC Fabric GUI Patch",
         "kind": "gui_patch",
         "package_type": "gui_patch",
-        "released": "261205",
-        "version": "1.9.1",
-        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.1.exe",
-        "sha256": "a1634a2839b1186fc711cc72d0f306437947ab55d06182645b01b0bc54f5e6d1",
-        "size_bytes": 26712824,
+        "released": "261206",
+        "version": "1.9.2",
+        "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.2.exe",
+        "sha256": "46707ea680149200c14fce4634c1c4d97cb91291278da8d2f2c326e4426fc12f",
+        "size_bytes": 26771280,
         "channel": "lfs",
-        "notes": "新增「仅本人声音」：保留靠近麦克风的本人声音，抑制远处的人声和环境混响，延迟约增加 32 毫秒。模型在附加资源中下载。\n音频页改版：试听支持循环播放和音量调节，监听音量与混音音量分开设置，切换设备后播放位置保持不变。\n设置页改用分类筛选，新增搜索和致谢。\n手机配对区域显示每台手机是否在线、由哪台手机控制，并可收回控制。\n安装、音频工具和社区任务的后台下载进度显示在左下角。\n投稿页新增总览。\n报错的位置和形式统一，后台提示支持全部 8 种语言。\n加强模型加载、退出登录和压缩包读取的安全性。\n修复部分分离模型和 HuBERT 在内置运行环境中无法加载的问题。"
+        "notes": "修复「仅本人声音」模型在附加资源中不显示的问题。实时处理类模型归入实时分类。\n底栏只在引擎资源齐全时显示「引擎就绪」。\n登录授权页显示 RVC Fabric 名称。已登录的用户无需重新登录。\n运行环境、引擎资源和附加模型只从官网清单给出的地址下载。\n官方音色封面改由社区提供。\n语言名称只显示语言，不显示地区。\n投稿封面上限改为 1 MB。"
       }
     ],
     "engine_core": [
@@ -105,20 +105,20 @@
     ]
   },
   "app": {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "channel": "stable",
     "gui": {
       "package_type": "full_package",
-      "version": "1.9.1",
+      "version": "1.9.2",
       "kind": "exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVdia1RiRC9IYlhxWjcvQ2hBcDFuQU90alZtYVU4NmRFWExPdmY5Yko3VS91OGpObUZDNkNTRkp6ZEhJekl1ZmtGOGRhZWhJNWQzSkYwT2lZaTVaTWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwNjMyCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMS5leGUKRWRHZG9WdkFMVDllNUhIWkVDdDVqUTRITXRQZUFuS09ZQUEzejUzUU9kUFdzcHZ0UGw1TzZuRjZ5NlpxekhjTUVBUWRQdVk1bE4yeGliSlZpK2VOQXc9PQo=",
-      "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.1\",\"package_type\":\"full_package\",\"sha256\":\"a1634a2839b1186fc711cc72d0f306437947ab55d06182645b01b0bc54f5e6d1\",\"min_app_version\":\"0.0.0\"}",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWRTTVBpZzkrM3AzRVNtbkUzeU05UGg5a3lFTjRMaXg1TnpLSktTQWxQbXlsTndwZ1ZWWUhWNGwyRmFiS3ZBTGh3bUdrbENSMEpCNjEyY08yLzhwb0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwNjMyCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMS5leGUubWFuaWZlc3QuanNvbgp5L2RnN0FpZ3J0c0h3VzVIK2lGRUQ2dzhuWDhGTkFSblA0cUZQZ2UwVEN0UGVwOTF0RFVITDhKeHRidGlNMnVhWTB2cTBNSTM1SXROT1I5Z2FKd2NBQT09Cg==",
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.1.exe",
-      "sha256": "a1634a2839b1186fc711cc72d0f306437947ab55d06182645b01b0bc54f5e6d1",
-      "size_bytes": 26712824,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWNBUlErNm5LRzZ0akRPRGh2cUJ2cXNKcitqdEVMWkxGRHpPaDN4TkJlREZ2TERUbXI4ekVhZjN6TVovYzRSeXdXa1NKVE9GcW9ZVjZJTUFYUFZic1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTA3CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMi5leGUKZUdwWVRaNFlHUnkyelFmYzgwaGcrRDM2MWIvMldyaWdQUGpmODJZQllJZWRPVVpuUFpNZTcxUnNBd0hpZTNQSXF3OXlra3JrM3NHZlhxWDRlak5pQ0E9PQo=",
+      "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.2\",\"package_type\":\"full_package\",\"sha256\":\"46707ea680149200c14fce4634c1c4d97cb91291278da8d2f2c326e4426fc12f\",\"min_app_version\":\"0.0.0\"}",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVpVY3NaVWNERzQ3citnbmJxeXBLNEFXWkkzUWxkaWNYL1RtM3Vha25hTHMzRjdUUk5FdG1jWnlQQkIvU1poM3lzejR3bFFiSi9GY3ZDc0M1V0h1THdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTA3CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMi5leGUubWFuaWZlc3QuanNvbgpZTGUxRXVMQW1SeUwyV251UDVHNVg5dm9vK1pZWlNZRzRyOWc0dCtOTWZaQk93eTY5cDhUdGsxd3J3MWpVR08xaitMaWt5SzNXclBLRDNVZUR0UHJCZz09Cg==",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.2.exe",
+      "sha256": "46707ea680149200c14fce4634c1c4d97cb91291278da8d2f2c326e4426fc12f",
+      "size_bytes": 26771280,
       "min_app_version": "0.0.0",
-      "notes": "新增「仅本人声音」：保留靠近麦克风的本人声音，抑制远处的人声和环境混响，延迟约增加 32 毫秒。模型在附加资源中下载。\n音频页改版：试听支持循环播放和音量调节，监听音量与混音音量分开设置，切换设备后播放位置保持不变。\n设置页改用分类筛选，新增搜索和致谢。\n手机配对区域显示每台手机是否在线、由哪台手机控制，并可收回控制。\n安装、音频工具和社区任务的后台下载进度显示在左下角。\n投稿页新增总览。\n报错的位置和形式统一，后台提示支持全部 8 种语言。\n加强模型加载、退出登录和压缩包读取的安全性。\n修复部分分离模型和 HuBERT 在内置运行环境中无法加载的问题。"
+      "notes": "修复「仅本人声音」模型在附加资源中不显示的问题。实时处理类模型归入实时分类。\n底栏只在引擎资源齐全时显示「引擎就绪」。\n登录授权页显示 RVC Fabric 名称。已登录的用户无需重新登录。\n运行环境、引擎资源和附加模型只从官网清单给出的地址下载。\n官方音色封面改由社区提供。\n语言名称只显示语言，不显示地区。\n投稿封面上限改为 1 MB。"
     }
   },
   "community": {
