@@ -30,6 +30,9 @@
 /releases/:product/updater.json
   Cache-Control: public, max-age=0, must-revalidate
 
+/releases/:product/index.json
+  Cache-Control: public, max-age=0, must-revalidate
+
 /releases/:product/changelog.json
   Cache-Control: public, max-age=0, must-revalidate
 

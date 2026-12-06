@@ -39,10 +39,7 @@ function localPath(directory, name) {
 }
 
 async function readSource(source, name) {
-  if (source.directory) return readFile(localPath(source.directory, name));
-  const response = await get(new URL(name, source.url));
-  if (!response.ok) throw new Error(`HTTP ${response.status} ${response.url}`);
-  return Buffer.from(await response.arrayBuffer());
+  return readFile(localPath(source.directory, name));
 }
 
 async function readJson(source, name) {
@@ -98,22 +95,10 @@ async function copyAnnouncementImages(plaza, source, publicBase) {
     const value = item[field].trim().replaceAll('\\', '/');
     let filename = sources.get(value);
     if (!filename) {
-      let bytes, extension;
-      if (source.directory) {
-        bytes = await readFile(localPath(source.directory, value));
-        extension = extname(value).toLowerCase().replace('.jpeg', '.jpg');
-        if (!new Set(IMAGE_EXTENSIONS.values()).has(extension)) {
-          throw new Error(`Unsupported local announcement image: ${value}`);
-        }
-      } else {
-        const url = new URL(value.replace(/^\/+/, ''), source.url);
-        if (url.protocol !== 'https:' || !(url.hostname === 'cnb.cool' || url.hostname.endsWith('.cnb.cool'))) {
-          throw new Error(`Announcement image must have a CNB URL: ${value}`);
-        }
-        const response = await get(url);
-        extension = IMAGE_EXTENSIONS.get(response.headers.get('content-type')?.split(';')[0]);
-        if (!response.ok || !extension) throw new Error(`Cannot read announcement image ${url.href}`);
-        bytes = Buffer.from(await response.arrayBuffer());
+      const bytes = await readFile(localPath(source.directory, value));
+      const extension = extname(value).toLowerCase().replace('.jpeg', '.jpg');
+      if (!new Set(IMAGE_EXTENSIONS.values()).has(extension)) {
+        throw new Error(`Unsupported local announcement image: ${value}`);
       }
       filename = `${createHash('sha256').update(bytes).digest('hex')}${extension}`;
       files.set(filename, bytes);

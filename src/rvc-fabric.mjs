@@ -68,16 +68,6 @@ export const rvcFabricProduct = {
         "ja": "GitHub"
       },
       "external": true
-    },
-    {
-      "href": "https://cnb.cool/Turing-Mirror/RVC-Fabric-Releases",
-      "label": {
-        "sc": "CNB 下载",
-        "tc": "CNB 下載",
-        "en": "Download from CNB",
-        "ja": "CNB からダウンロード"
-      },
-      "external": true
     }
   ],
   "note": {
