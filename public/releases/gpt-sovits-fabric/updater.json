@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "notes": "登录授权页显示 GPT-SoVITS Fabric 名称。已登录的用户无需重新登录。\n运行环境、底模包、运行库和附加模型只从官网清单给出的地址下载。\n语言名称只显示语言，不显示地区。\n投稿封面上限改为 1 MB。\n修正多语言界面中关注提示的译文。",
-  "pub_date": "2026-12-06T08:09:26Z",
+  "version": "1.1.2",
+  "notes": "社区新增头像。在账号菜单中设置后，账号按钮、作者主页和模型详情都会显示头像。头像每 24 小时可更换一次。\n作者可以下架自己已发布的模型。下架后其他人无法再查看或下载此模型，上传的文件同时删除。\n模型详情新增举报。原作者可以对转载的模型认领作者身份。\n修正社区请求过于频繁时显示的提示。",
+  "pub_date": "2026-12-06T16:21:43Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.1.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRER3ZVlub0Y3WTlHSFN4a0RDUXI3RFFjUGdUVU9xZS9IdTBrclY4d0FaQUZWUFI3d1RxRTc5UFFsZEJrclB0ckd6YXllT25USmo2eWE1MUxycWNDR1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTIzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjEuZXhlClgreENkTXZIZllmeHkzTjJzSVNkM1ZxZWdFSnZ6cG9sWVg4aWUwWUlWT2JYZUM3L1NYZHcreWlzN0RzZHNrQXUrUXMzeU5rU3dsUm1KMnhJMS83b0JBPT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.2.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE9kenF6cWhCY2dydXZ2ZlZmTWpXREsrWjRqR2tCQUl1cDVWYjErYWVvQ2dReGxTS0dGNEtqbUNZa0N2T3NMVGZxV1ZudW0yYnhTTXZYdjNMbFh2MWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczNzYzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjIuZXhlCjN5MFovV3E1NzhacDVMUkg4OGc4VU15dmhkdjIrbm9UeWRTcFJFeUJma09xWTljZEpjWlRZdld1eTFnSElHUWMvaG4yRDRxZUlQc1FZdWx4WjczaUJRPT0K"
     }
   }
 }

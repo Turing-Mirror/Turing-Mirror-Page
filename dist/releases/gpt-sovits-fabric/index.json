@@ -8,26 +8,26 @@
   ],
   "note": "由 scripts/build_catalog.py 从 catalog/sources.json 编译，勿手改",
   "app": {
-    "name": "GPT-SoVITS-Fabric-Setup-1.1.1.exe",
-    "version": "1.1.1",
+    "name": "GPT-SoVITS-Fabric-Setup-1.1.2.exe",
+    "version": "1.1.2",
     "channel": "release",
-    "size_bytes": 27395202,
-    "sha256": "acfc78fd77755fc588968eafcd3ac8073159665c0f4f59cde8713bb66ffae50c",
+    "size_bytes": 27427985,
+    "sha256": "db85e243ff7c4962c3b81bbcdd09c4dd809f3ebc98920f659170a3b16b69fa21",
     "urls": [
-      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.1.exe"
+      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.2.exe"
     ],
     "gui": {
       "package_type": "full_package",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.1.exe",
-      "sha256": "acfc78fd77755fc588968eafcd3ac8073159665c0f4f59cde8713bb66ffae50c",
-      "size_bytes": 27395202,
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRER3ZVlub0Y3WTlHSFN4a0RDUXI3RFFjUGdUVU9xZS9IdTBrclY4d0FaQUZWUFI3d1RxRTc5UFFsZEJrclB0ckd6YXllT25USmo2eWE1MUxycWNDR1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTIzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjEuZXhlClgreENkTXZIZllmeHkzTjJzSVNkM1ZxZWdFSnZ6cG9sWVg4aWUwWUlWT2JYZUM3L1NYZHcreWlzN0RzZHNrQXUrUXMzeU5rU3dsUm1KMnhJMS83b0JBPT0K",
-      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.1\",\"package_type\":\"full_package\",\"sha256\":\"acfc78fd77755fc588968eafcd3ac8073159665c0f4f59cde8713bb66ffae50c\",\"min_app_version\":\"0.0.0\"}\n",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRER2WVBOdGdFc2l6SHNFS2FhT2R5YUZ3MCt4VTFBTEdyUnVaMjRDcXNDZGk3Q1Bnd1hHMEtEWHpkUFhKV25ka1M3SVJhWE04N2JYclFReDdmYS80OXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ0NTI0CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjEuZXhlLm1hbmlmZXN0Lmpzb24KSXU2OWtEd0IyYkVRZ0xoYlhuMCtGc1ZRSTZoOEVoa0Q4ejRFRkJha2JjOGtmclFzYXdBTzNpdHRmaStsQkQ5aXZuczQ2bUNXOUtRbEVxaUhpaXAxQ2c9PQo=",
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.2.exe",
+      "sha256": "db85e243ff7c4962c3b81bbcdd09c4dd809f3ebc98920f659170a3b16b69fa21",
+      "size_bytes": 27427985,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE9kenF6cWhCY2dydXZ2ZlZmTWpXREsrWjRqR2tCQUl1cDVWYjErYWVvQ2dReGxTS0dGNEtqbUNZa0N2T3NMVGZxV1ZudW0yYnhTTXZYdjNMbFh2MWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczNzYzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjIuZXhlCjN5MFovV3E1NzhacDVMUkg4OGc4VU15dmhkdjIrbm9UeWRTcFJFeUJma09xWTljZEpjWlRZdld1eTFnSElHUWMvaG4yRDRxZUlQc1FZdWx4WjczaUJRPT0K",
+      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.2\",\"package_type\":\"full_package\",\"sha256\":\"db85e243ff7c4962c3b81bbcdd09c4dd809f3ebc98920f659170a3b16b69fa21\",\"min_app_version\":\"0.0.0\"}\n",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREtRb2JZR21WYjNIaTVETHRmTGRaN0x5MHZrQm5ROWxtdG43QmNlWEVyT3V5dmI2WlBqaTY2Q3NYd2JvVTV6Y0MwVG9icGtkTVZsVkhlS3g0T3Y4Y2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczNzYzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjIuZXhlLm1hbmlmZXN0Lmpzb24KUjdCcTdHMmIzcGdEREh2WGxxUVlFUXBXeFFGMmFlTytLQUN5MUZSNDRDQWNuMWZpbkI5UlVGWEpiZ00zbDJoVDV1RDZhTFVlVGNpY1o4NndJK2grRGc9PQo=",
       "min_app_version": "0.0.0",
-      "notes": "登录授权页显示 GPT-SoVITS Fabric 名称。已登录的用户无需重新登录。\n运行环境、底模包、运行库和附加模型只从官网清单给出的地址下载。\n语言名称只显示语言，不显示地区。\n投稿封面上限改为 1 MB。\n修正多语言界面中关注提示的译文。"
+      "notes": "社区新增头像。在账号菜单中设置后，账号按钮、作者主页和模型详情都会显示头像。头像每 24 小时可更换一次。\n作者可以下架自己已发布的模型。下架后其他人无法再查看或下载此模型，上传的文件同时删除。\n模型详情新增举报。原作者可以对转载的模型认领作者身份。\n修正社区请求过于频繁时显示的提示。"
     }
   },
   "engine_core": {
