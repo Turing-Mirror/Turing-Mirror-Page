@@ -1,11 +1,11 @@
 {
-  "version": "1.1.2",
-  "notes": "社区新增头像。在账号菜单中设置后，账号按钮、作者主页和模型详情都会显示头像。头像每 24 小时可更换一次。\n作者可以下架自己已发布的模型。下架后其他人无法再查看或下载此模型，上传的文件同时删除。\n模型详情新增举报。原作者可以对转载的模型认领作者身份。\n修正社区请求过于频繁时显示的提示。",
-  "pub_date": "2026-12-06T16:21:43Z",
+  "version": "1.1.3",
+  "notes": "补全运行环境时无法连接官网，改为提示网络错误，不再提示运行环境清单缺少校验值。",
+  "pub_date": "2026-12-10T10:32:27Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.2.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE9kenF6cWhCY2dydXZ2ZlZmTWpXREsrWjRqR2tCQUl1cDVWYjErYWVvQ2dReGxTS0dGNEtqbUNZa0N2T3NMVGZxV1ZudW0yYnhTTXZYdjNMbFh2MWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczNzYzCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjIuZXhlCjN5MFovV3E1NzhacDVMUkg4OGc4VU15dmhkdjIrbm9UeWRTcFJFeUJma09xWTljZEpjWlRZdld1eTFnSElHUWMvaG4yRDRxZUlQc1FZdWx4WjczaUJRPT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.3.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREtwczY4dFBhem5KcnFQZHluM0RSellwa2pqZXo1MVB6QUgzOC9FREdlamVmNUFxMWxENGQrbjExQXRpYktHbjBNaWp5c1hEMndFOXI3TUpRaUw1MHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk4Njg4CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjMuZXhlCjIrOStPS1VWMzFIY3orTjN4VTZrSVo1WGc0K0w4UE0vMjFqQ0lTTWNabUlhbGJjenREVVk5MHFoTE1MZ3ZvK1JDZ1JPSjlkWTgweGNDUUQyR0dYNUJnPT0K"
     }
   }
 }
