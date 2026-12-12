@@ -1,19 +1,19 @@
 {
   "app": {
-    "version": "1.9.3",
+    "version": "1.9.4",
     "channel": "stable",
     "gui": {
       "package_type": "full_package",
-      "version": "1.9.3",
+      "version": "1.9.4",
       "kind": "exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVErNjRXN01VVjM5ZFI1SEJJTmZCdTZoWnBrdlhMOW1oNU9IbG1Cd0dqYlJVTTBnR0Z5R05zQ2lRQmxHWXhobzhGNFNzSVlRcjE3MFZQNzFKTnYzVXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczOTQwCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMy5leGUKOHNXZXdnRFI2YjVibDBMbGY1enM0TmJhVmlNSFE2T0MrQWlxZTlCZ0k1WVN6Q29EMWc4dUlySnlhT0krdGdQN0tpWE5Uc3dBZnBwelF5TWVlNXZJQVE9PQo=",
-      "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.3\",\"package_type\":\"full_package\",\"sha256\":\"1ed117952f88505df4f931397df6fea8bd9828f275ff4a7cfc573d83e56a00dd\",\"min_app_version\":\"0.0.0\"}",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVlsWXpud1NUNEVYZi9FVmIya05YOFRrMkFOSnFkRm1PWjNhNXlwTXh4am1GWkdQRGZkMHdFamVOci9XNXpWNWRSN3B2d3kxU1JXVStDTUVlR2ZMOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTczOTQwCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuMy5leGUubWFuaWZlc3QuanNvbgovTFlaQUN3TEsvZDZlblRkWElpamJvMEVCUXZzV1ZOQi9XKzJlUEkxSlVERWRyVXp1THN3RjVaWW1jRUFWUWdDN0hIZ3VaYnVxb0J6QzIxOXVXRjNBdz09Cg==",
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.3.exe",
-      "sha256": "1ed117952f88505df4f931397df6fea8bd9828f275ff4a7cfc573d83e56a00dd",
-      "size_bytes": 26858140,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVg4VTRmZDZURWYxa3Yvc2RtQll6MGs0MmhoU0JHWUV0QUpadkZSZnFNQUVUWHNtaVc5KzBMYWVpRTZZOFl5aEpNc3dzbjU2RFBEWW1PY0V1WDFjMmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMDk5CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNC5leGUKYy9LMmc2UEtIZUZ2WURlTTRRaGpEZXpxSnFtWkhWN09sNWxTdHlnSFIwWWdOelJ4WFFwSnFvYjNyVmZySjNoYnlnczBEdkhKY1hVbng0aU8wQzdoQkE9PQo=",
+      "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.4\",\"package_type\":\"full_package\",\"sha256\":\"03901ca0b159b2fc04fd553b01e27540deb70ba09781bdf5671e9a8041f5a1fe\",\"min_app_version\":\"0.0.0\"}",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVFIbHpVZGJNb2NQd1ROdW1DcGtwZzhrZGd4NDZpKzRreDhwa28vTE9USm5ZUWhKTURHcWROZjdCMkx6NE5qTW40SW12Q21mYXVNdkk0cDAwQ2xXV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMDk5CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNC5leGUubWFuaWZlc3QuanNvbgpzZlYyMzFZMTMzSzdWME1GbUROVmk1MHRxQWZMTVpkZWppeVAybGVvaXhhNERaalZSQmNFQlJEbWVUTlVUY0xzeHJGaVhhVm55S1BWaEhWcjd4VUlCZz09Cg==",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.4.exe",
+      "sha256": "03901ca0b159b2fc04fd553b01e27540deb70ba09781bdf5671e9a8041f5a1fe",
+      "size_bytes": 27072755,
       "min_app_version": "0.0.0",
-      "notes": "社区新增头像。在账号菜单中设置后，账号按钮、作者主页和音色详情都会显示头像。头像每 24 小时可更换一次。\n作者可以下架自己已发布的音色。下架后其他人无法再查看或下载此音色，上传的文件同时删除。\n音色详情新增举报。原作者可以对转载的音色认领作者身份。\n修正社区请求过于频繁时显示的提示。"
+      "notes": "新增软件公告。普通公告显示在底部提示条，重要公告在启动时以弹窗显示。\n社区页底部可以在更新日志和公告之间切换。\n删除社区页的投放与置顶、模型页的推广横幅以及导航上的新内容提示点。"
     }
   }
 }
