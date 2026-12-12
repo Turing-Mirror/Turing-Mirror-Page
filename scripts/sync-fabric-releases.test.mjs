@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
@@ -10,7 +10,6 @@ function fixtures(slug) {
   const url = `https://cdn.turingmirror.com/f/${slug}/${product.setupName(version)}`;
   return {
     'changelog.json': { entries: [{ version }] },
-    'plaza.json': { items: [] },
     'updater.json': { version, platforms: { 'windows-x86_64': { url, signature: 'public-signature' } } },
     'index.json': { app: { version, gui: { version, url, sha256: 'a'.repeat(64), size_bytes: 123 } }, runtimes: { cpu: {} } },
   };
@@ -30,13 +29,10 @@ function mockSetup(t, size = '123') {
 }
 
 for (const slug of Object.keys(PRODUCTS)) {
-  test(`${slug} reads local metadata and images and copies the full index`, async t => {
+  test(`${slug} reads local metadata and copies the full index`, async t => {
     const root = await mkdtemp(join(tmpdir(), 'fabric-local-'));
     t.after(() => rm(root, { recursive: true, force: true }));
     const files = fixtures(slug);
-    files['plaza.json'].items.push({ image: 'images/notice.png' });
-    await mkdir(join(root, 'images'));
-    await writeFile(join(root, 'images/notice.png'), Buffer.from('image bytes'));
     await writeFixtures(root, files);
     const requests = mockSetup(t);
     const output = join(root, 'output');
@@ -44,14 +40,14 @@ for (const slug of Object.keys(PRODUCTS)) {
     assert.equal(requests.length, 1);
     assert.equal(requests[0][1], 'HEAD');
     assert.match(requests[0][0], /^https:\/\/cdn.turingmirror.com\/f\//);
+    assert.deepEqual(JSON.parse(await readFile(join(output, 'changelog.json'))), files['changelog.json']);
+    assert.deepEqual(JSON.parse(await readFile(join(output, 'updater.json'))), files['updater.json']);
     assert.deepEqual(JSON.parse(await readFile(join(output, 'index.json'))), files['index.json']);
     if (PRODUCTS[slug].syncAppJson) {
       const app = JSON.parse(await readFile(join(output, 'app.json')));
       assert.deepEqual(app, { app: files['index.json'].app });
     }
-    const plaza = JSON.parse(await readFile(join(output, 'plaza.json')));
-    const imageName = new URL(plaza.items[0].image).pathname.split('/').at(-1);
-    assert.equal((await readFile(join(output, 'images', imageName))).toString(), 'image bytes');
+    await assert.rejects(readFile(join(output, 'plaza.json')), { code: 'ENOENT' });
   });
 }
 

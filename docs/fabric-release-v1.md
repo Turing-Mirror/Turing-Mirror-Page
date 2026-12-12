@@ -57,8 +57,10 @@ npm run check
 npm run check:seo
 ```
 
-RVC 从 CNB raw 读取清单和公告图片。迁移期间，脚本只接受与产品及版本完全匹配的旧 CNB 安装包地址，将其转换为 CDN 地址；HEAD 和大小检查都访问 CDN。其他安装包地址会报错。
+RVC 从 CNB raw 读取清单。迁移期间，脚本只接受与产品及版本完全匹配的旧 CNB 安装包地址，将其转换为 CDN 地址；HEAD 和大小检查都访问 CDN。其他安装包地址会报错。
 
-GSV 从本地发布仓读取清单，公告图片使用相对该仓的路径；同步过程不访问 GSV CNB。脚本校验 updater、index、更新日志版本一致，以及 CDN HEAD 返回的大小与清单一致，再写入官网。
+GSV 从本地发布仓读取清单；同步过程不访问 GSV CNB。脚本校验 updater、index、更新日志版本一致，以及 CDN HEAD 返回的大小与清单一致，再写入官网。
 
-核对 `public/releases/` 和 `dist/releases/` 中的 updater、changelog、plaza、公告图片，以及 RVC 的 `app.json`、GSV 的完整 `index.json`。正常发版时提交并推送官网，等待 Pages 部署，再验证线上清单和下载。本任务卡的验证阶段只在本地提交，不推送、不部署、不上传或清理远端文件。
+核对 `public/releases/` 和 `dist/releases/` 中的 updater、changelog，以及 RVC 的 `app.json`、GSV 的完整 `index.json`。正常发版时提交并推送官网，等待 Pages 部署，再验证线上清单和下载。本任务卡的验证阶段只在本地提交，不推送、不部署、不上传或清理远端文件。
+
+`public/releases/rvc-fabric/plaza.json`、`public/releases/gpt-sovits-fabric/plaza.json` 及其 `public/_headers` 规则与 `dist` 副本仅保留用于兼容已发布客户端，可在 RVC Fabric 1.9.4 与 GPT-SoVITS Fabric 1.1.4 发布三个月后删除。

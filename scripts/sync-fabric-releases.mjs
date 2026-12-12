@@ -1,6 +1,5 @@
-import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { extname, join, relative, resolve, sep } from 'node:path';
+import { join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const PRODUCTS = {
@@ -16,10 +15,6 @@ export const PRODUCTS = {
     syncIndexJson: true,
   },
 };
-const IMAGE_EXTENSIONS = new Map([
-  ['image/png', '.png'], ['image/jpeg', '.jpg'], ['image/webp', '.webp'],
-  ['image/gif', '.gif'], ['image/avif', '.avif'],
-]);
 
 async function get(url, method = 'GET') {
   return fetch(url, {
@@ -86,52 +81,18 @@ async function readRelease(slug, product, changelog, expectedVersion) {
   return { updater, index };
 }
 
-async function copyAnnouncementImages(plaza, source, publicBase) {
-  const files = new Map();
-  const sources = new Map();
-  for (const item of plaza.items) {
-    const field = ['image', 'image_url', 'cover'].find(key => typeof item[key] === 'string' && item[key].trim());
-    if (!field) continue;
-    const value = item[field].trim().replaceAll('\\', '/');
-    let filename = sources.get(value);
-    if (!filename) {
-      const bytes = await readFile(localPath(source.directory, value));
-      const extension = extname(value).toLowerCase().replace('.jpeg', '.jpg');
-      if (!new Set(IMAGE_EXTENSIONS.values()).has(extension)) {
-        throw new Error(`Unsupported local announcement image: ${value}`);
-      }
-      filename = `${createHash('sha256').update(bytes).digest('hex')}${extension}`;
-      files.set(filename, bytes);
-      sources.set(value, filename);
-    }
-    item[field] = new URL(`images/${filename}`, publicBase).href;
-  }
-  return files;
-}
-
 export async function sync(slug, product, expectedVersion, output = fileURLToPath(new URL(`../public/releases/${slug}/`, import.meta.url))) {
-  const publicBase = `https://www.turingmirror.com/releases/${slug}/`;
-  const [changelog, plaza] = await Promise.all(
-    ['changelog.json', 'plaza.json'].map(file => readJson(product.source, file)));
-  if (!Array.isArray(changelog.data.entries) || !Array.isArray(plaza.data.items)) {
-    throw new Error('The changelog or announcements have an unexpected format.');
+  const changelog = await readJson(product.source, 'changelog.json');
+  if (!Array.isArray(changelog.data.entries)) {
+    throw new Error('The changelog has an unexpected format.');
   }
-  const [{ updater, index }, images] = await Promise.all([
-    readRelease(slug, product, changelog.data, expectedVersion),
-    copyAnnouncementImages(plaza.data, product.source, publicBase),
-  ]);
+  const { updater, index } = await readRelease(slug, product, changelog.data, expectedVersion);
   await mkdir(output, { recursive: true });
-  if (images.size) {
-    const imageDirectory = join(output, 'images');
-    await mkdir(imageDirectory, { recursive: true });
-    for (const [filename, bytes] of images) await writeFile(join(imageDirectory, filename), bytes);
-  }
   await writeFile(join(output, 'changelog.json'), changelog.text);
-  await writeFile(join(output, 'plaza.json'), images.size ? JSON.stringify(plaza.data, null, 2) + '\n' : plaza.text);
   await writeFile(join(output, 'updater.json'), updater.text);
   if (product.syncAppJson) await writeFile(join(output, 'app.json'), JSON.stringify({ app: index.data.app }, null, 2) + '\n');
   if (product.syncIndexJson) await writeFile(join(output, 'index.json'), index.text);
-  console.log(`${slug}: ${updater.data.version}, ${images.size} announcement images`);
+  console.log(`${slug}: ${updater.data.version}`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
