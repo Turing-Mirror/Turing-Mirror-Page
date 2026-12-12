@@ -8,26 +8,26 @@
   ],
   "note": "由 scripts/build_catalog.py 从 catalog/sources.json 编译，勿手改",
   "app": {
-    "name": "GPT-SoVITS-Fabric-Setup-1.1.4.exe",
-    "version": "1.1.4",
+    "name": "GPT-SoVITS-Fabric-Setup-1.1.5.exe",
+    "version": "1.1.5",
     "channel": "release",
-    "size_bytes": 27579132,
-    "sha256": "da351adae862e0a31bb56b8c6da40e26fcc9e62d47552a440ae3e1d7e1697f86",
+    "size_bytes": 27579896,
+    "sha256": "b3776c35e1da5003a4a73fdf61b5d8347a1e393eba28e2ccf225fa30eff66c5d",
     "urls": [
-      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.4.exe"
+      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.5.exe"
     ],
     "gui": {
       "package_type": "full_package",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.4.exe",
-      "sha256": "da351adae862e0a31bb56b8c6da40e26fcc9e62d47552a440ae3e1d7e1697f86",
-      "size_bytes": 27579132,
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE1yMWlEaWVqbzFaSHMxeEdjSEtGU08wSUdaK01JSXFnTUM0bzV4M0JEL1JaU3B5Q290c1BaM1JKNVJxSVpOSnVyUHE5bHg1NTVKV2FKdnFrTlZoT2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwNDM1CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjQuZXhlCkpzeWdVcFpzOGN3dHRQYldKZlZQT0ttMmVqUm5yYnNGeU8xbW1QUWVRYzNka1o0M0Y2NDdxeGNucWlsWU9nY1R3TDFETE5XcWRxckswYWY5L3BkYkRnPT0K",
-      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.4\",\"package_type\":\"full_package\",\"sha256\":\"da351adae862e0a31bb56b8c6da40e26fcc9e62d47552a440ae3e1d7e1697f86\",\"min_app_version\":\"0.0.0\"}\n",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRERNUElsRkhMNWxXMkFwa2dQc3lWRS9WZU0vVUVVZGVmZzZxcy9rTUFXNWpxOHVyc1h1V05EYlh5QkRsb1NoTmN2OVYrOUdtaENmS3dlbndYNTVvZGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwNDM2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjQuZXhlLm1hbmlmZXN0Lmpzb24KZDlGcVh1MWloUzV4SXd2MXB5SEp1L2wxMzhOUnNGUHBVRk1RTTV3N201dStzNm4yNy93anF4dTdsNFZUQVhlNEJmV0k5OHJPSDZSTVVQditwQWtEQ0E9PQo=",
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.5.exe",
+      "sha256": "b3776c35e1da5003a4a73fdf61b5d8347a1e393eba28e2ccf225fa30eff66c5d",
+      "size_bytes": 27579896,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREZiTkhXU25PeEllZlhaVHNnaytSbmxmNmJJdjhWYThvTElCMnVVTCtYYnBCMjJSVCtIS0lpVTVwZFRPcWlGNytLLzJBMVdPbmhMWWtsQ0t2bkF3Q2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNTk2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjUuZXhlCmFIUkxlQnFkWnRqUjBod09LRHkyUGE3djNPSnJ0Q21hOGRGZW4zdU9yeThXRlBTbUljcDdocEVlaWNhTXlMNFpKWTdvVkNZTldHL2ZEUU5ob3JsZkN3PT0K",
+      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.5\",\"package_type\":\"full_package\",\"sha256\":\"b3776c35e1da5003a4a73fdf61b5d8347a1e393eba28e2ccf225fa30eff66c5d\",\"min_app_version\":\"0.0.0\"}\n",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREhkMzZOSTdDSWNIWG4vcjlZNzlFWGhMM1RLNUlTNVE0WWZzV1pJYTFrQWhleVlSTkwyTHB1TzliNkV5N1h2OFh3UzA4enFXZWRrZEhkMy9EQnhPUFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNTk2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjUuZXhlLm1hbmlmZXN0Lmpzb24KUGFLdTNrL0NKNDl0RmNTYXh6NDlYRGQ2cDljZ2JEeTc3Uk1rSEppaEJPcWJPUS9CWWVXeHVvUElZUjhWZkpBWDMrRk54NmhzblRDWTNQYVc3TCtlQ2c9PQo=",
       "min_app_version": "0.0.0",
-      "notes": "新增软件公告。普通公告显示在底部提示条，重要公告在启动时以弹窗显示。\n社区页底部可以在更新日志和公告之间切换。\n删除社区页的投放与置顶、模型页的推广横幅以及导航上的新内容提示点。"
+      "notes": "审核页以及更新日志和公告的“查看全部”页改为居中显示，与设置页一致。\n公告编辑器把标题和正文移到最前，报错改为离开输入框或点击发布后才显示。未发布的草稿在切换页面后保留，替换或放弃修改前会先确认。\n投稿和批量发布页统一使用标题左侧的返回箭头。"
     }
   },
   "engine_core": {

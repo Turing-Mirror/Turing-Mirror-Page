@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
-  "notes": "新增软件公告。普通公告显示在底部提示条，重要公告在启动时以弹窗显示。\n社区页底部可以在更新日志和公告之间切换。\n删除社区页的投放与置顶、模型页的推广横幅以及导航上的新内容提示点。",
-  "pub_date": "2026-12-12T10:14:34Z",
+  "version": "1.1.5",
+  "notes": "审核页以及更新日志和公告的“查看全部”页改为居中显示，与设置页一致。\n公告编辑器把标题和正文移到最前，报错改为离开输入框或点击发布后才显示。未发布的草稿在切换页面后保留，替换或放弃修改前会先确认。\n投稿和批量发布页统一使用标题左侧的返回箭头。",
+  "pub_date": "2026-12-12T16:10:19Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.4.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE1yMWlEaWVqbzFaSHMxeEdjSEtGU08wSUdaK01JSXFnTUM0bzV4M0JEL1JaU3B5Q290c1BaM1JKNVJxSVpOSnVyUHE5bHg1NTVKV2FKdnFrTlZoT2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwNDM1CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjQuZXhlCkpzeWdVcFpzOGN3dHRQYldKZlZQT0ttMmVqUm5yYnNGeU8xbW1QUWVRYzNka1o0M0Y2NDdxeGNucWlsWU9nY1R3TDFETE5XcWRxckswYWY5L3BkYkRnPT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.5.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREZiTkhXU25PeEllZlhaVHNnaytSbmxmNmJJdjhWYThvTElCMnVVTCtYYnBCMjJSVCtIS0lpVTVwZFRPcWlGNytLLzJBMVdPbmhMWWtsQ0t2bkF3Q2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNTk2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjUuZXhlCmFIUkxlQnFkWnRqUjBod09LRHkyUGE3djNPSnJ0Q21hOGRGZW4zdU9yeThXRlBTbUljcDdocEVlaWNhTXlMNFpKWTdvVkNZTldHL2ZEUU5ob3JsZkN3PT0K"
     }
   }
 }

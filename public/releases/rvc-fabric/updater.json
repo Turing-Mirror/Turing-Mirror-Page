@@ -1,23 +1,23 @@
 {
-  "version": "1.9.4",
+  "version": "1.9.5",
   "release": {
-    "version": "1.9.4",
+    "version": "1.9.5",
     "package_type": "full_package",
     "min_app_version": "0.0.0",
-    "sha256": "03901ca0b159b2fc04fd553b01e27540deb70ba09781bdf5671e9a8041f5a1fe",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVg4VTRmZDZURWYxa3Yvc2RtQll6MGs0MmhoU0JHWUV0QUpadkZSZnFNQUVUWHNtaVc5KzBMYWVpRTZZOFl5aEpNc3dzbjU2RFBEWW1PY0V1WDFjMmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMDk5CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNC5leGUKYy9LMmc2UEtIZUZ2WURlTTRRaGpEZXpxSnFtWkhWN09sNWxTdHlnSFIwWWdOelJ4WFFwSnFvYjNyVmZySjNoYnlnczBEdkhKY1hVbng0aU8wQzdoQkE9PQo=",
-    "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.4\",\"package_type\":\"full_package\",\"sha256\":\"03901ca0b159b2fc04fd553b01e27540deb70ba09781bdf5671e9a8041f5a1fe\",\"min_app_version\":\"0.0.0\"}",
-    "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVFIbHpVZGJNb2NQd1ROdW1DcGtwZzhrZGd4NDZpKzRreDhwa28vTE9USm5ZUWhKTURHcWROZjdCMkx6NE5qTW40SW12Q21mYXVNdkk0cDAwQ2xXV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMDk5CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNC5leGUubWFuaWZlc3QuanNvbgpzZlYyMzFZMTMzSzdWME1GbUROVmk1MHRxQWZMTVpkZWppeVAybGVvaXhhNERaalZSQmNFQlJEbWVUTlVUY0xzeHJGaVhhVm55S1BWaEhWcjd4VUlCZz09Cg=="
+    "sha256": "f6bdd06593c88518005f63c5817711272c81b1b2002adebd6ff4f2fd80481d65",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWVCTWtKSnRqdm9hYUpvMkVocDZvWVBENnZkeFZOcmFMTFU5V0hLcStwU29ja0VFNE9iS3duZ2FmQkRMV2RpUzBQenZVK2JVNk1tbU1mSEdZVHpwT2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNzc1CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNS5leGUKZ29lZHI1Yk1jeVhycVM4aklRLzVqRGQwYXJFWEloZ2M4OWY0a1pkaEMwQVZ1cmpzM3pkOXEwTjR1VVVXVHh6UE5aZXRxbFVLZEJWblFvSUFwTFlVQnc9PQo=",
+    "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.5\",\"package_type\":\"full_package\",\"sha256\":\"f6bdd06593c88518005f63c5817711272c81b1b2002adebd6ff4f2fd80481d65\",\"min_app_version\":\"0.0.0\"}",
+    "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVFzT1dxUXJhK1lUdGIrLzJmM0FDOXVJOXVvSURwZjJmQ1pwdkpaYWJuYnF3TEJ0S1pFNlhXV1k0QmMxU3llNzc4R1EzTnkwQ1grSGlvbjNpYTdzUXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNzc1CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNS5leGUubWFuaWZlc3QuanNvbgpnYVlMZStLZmxjeEN4anhlMUoxTC9SbXNZRW5wMHZvOFBKZ1V3bGkzTUFqeXZPNFc0M3JlaUk5cEdNUFB6OFVIZUNwbVdNSDlBbFphYzNyaWUrVjFEUT09Cg=="
   },
-  "notes": "- 新增软件公告。普通公告显示在底部提示条，重要公告在启动时以弹窗显示。\n- 社区页底部可以在更新日志和公告之间切换。\n- 删除社区页的投放与置顶、模型页的推广横幅以及导航上的新内容提示点。",
-  "pub_date": "2026-12-12T10:08:19Z",
+  "notes": "- 审核页以及更新日志和公告的“查看全部”页改为居中显示，与设置页一致。\n- 公告编辑器把标题和正文移到最前，报错改为离开输入框或点击发布后才显示。未发布的草稿在切换页面后保留，替换或放弃修改前会先确认。\n- 投稿和批量发布页统一使用标题左侧的返回箭头。",
+  "pub_date": "2026-12-12T16:09:35Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.4.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVg4VTRmZDZURWYxa3Yvc2RtQll6MGs0MmhoU0JHWUV0QUpadkZSZnFNQUVUWHNtaVc5KzBMYWVpRTZZOFl5aEpNc3dzbjU2RFBEWW1PY0V1WDFjMmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMDk5CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNC5leGUKYy9LMmc2UEtIZUZ2WURlTTRRaGpEZXpxSnFtWkhWN09sNWxTdHlnSFIwWWdOelJ4WFFwSnFvYjNyVmZySjNoYnlnczBEdkhKY1hVbng0aU8wQzdoQkE9PQo=",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.5.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWVCTWtKSnRqdm9hYUpvMkVocDZvWVBENnZkeFZOcmFMTFU5V0hLcStwU29ja0VFNE9iS3duZ2FmQkRMV2RpUzBQenZVK2JVNk1tbU1mSEdZVHpwT2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNzc1CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuNS5leGUKZ29lZHI1Yk1jeVhycVM4aklRLzVqRGQwYXJFWEloZ2M4OWY0a1pkaEMwQVZ1cmpzM3pkOXEwTjR1VVVXVHh6UE5aZXRxbFVLZEJWblFvSUFwTFlVQnc9PQo=",
       "urls": [
-        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.4.exe",
-        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/0e1e964b67c04c397e21fa1b176597a0964b883c/fabric/setup/RVC-Fabric-Setup-1.9.4.exe"
+        "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.5.exe",
+        "https://modelscope.cn/models/Kara251/kara-rvc-model/resolve/59b561bee0ada4c948c9adff3871c3b8d59df130/fabric/setup/RVC-Fabric-Setup-1.9.5.exe"
       ]
     }
   }
