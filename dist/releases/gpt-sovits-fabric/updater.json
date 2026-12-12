@@ -1,11 +1,11 @@
 {
-  "version": "1.1.3",
-  "notes": "补全运行环境时无法连接官网，改为提示网络错误，不再提示运行环境清单缺少校验值。",
-  "pub_date": "2026-12-10T10:32:27Z",
+  "version": "1.1.4",
+  "notes": "新增软件公告。普通公告显示在底部提示条，重要公告在启动时以弹窗显示。\n社区页底部可以在更新日志和公告之间切换。\n删除社区页的投放与置顶、模型页的推广横幅以及导航上的新内容提示点。",
+  "pub_date": "2026-12-12T10:14:34Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.3.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREtwczY4dFBhem5KcnFQZHluM0RSellwa2pqZXo1MVB6QUgzOC9FREdlamVmNUFxMWxENGQrbjExQXRpYktHbjBNaWp5c1hEMndFOXI3TUpRaUw1MHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk4Njg4CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjMuZXhlCjIrOStPS1VWMzFIY3orTjN4VTZrSVo1WGc0K0w4UE0vMjFqQ0lTTWNabUlhbGJjenREVVk5MHFoTE1MZ3ZvK1JDZ1JPSjlkWTgweGNDUUQyR0dYNUJnPT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.4.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRE1yMWlEaWVqbzFaSHMxeEdjSEtGU08wSUdaK01JSXFnTUM0bzV4M0JEL1JaU3B5Q290c1BaM1JKNVJxSVpOSnVyUHE5bHg1NTVKV2FKdnFrTlZoT2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwNDM1CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjQuZXhlCkpzeWdVcFpzOGN3dHRQYldKZlZQT0ttMmVqUm5yYnNGeU8xbW1QUWVRYzNka1o0M0Y2NDdxeGNucWlsWU9nY1R3TDFETE5XcWRxckswYWY5L3BkYkRnPT0K"
     }
   }
 }
