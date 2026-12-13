@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "notes": "审核页以及更新日志和公告的“查看全部”页改为居中显示，与设置页一致。\n公告编辑器把标题和正文移到最前，报错改为离开输入框或点击发布后才显示。未发布的草稿在切换页面后保留，替换或放弃修改前会先确认。\n投稿和批量发布页统一使用标题左侧的返回箭头。",
-  "pub_date": "2026-12-12T16:10:19Z",
+  "version": "1.1.6",
+  "notes": "审核页的投稿、举报和认领工作台按窗口剩余高度填满页面，不再出现页面和工作台同时滚动。",
+  "pub_date": "2026-12-13T02:31:26Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.5.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREZiTkhXU25PeEllZlhaVHNnaytSbmxmNmJJdjhWYThvTElCMnVVTCtYYnBCMjJSVCtIS0lpVTVwZFRPcWlGNytLLzJBMVdPbmhMWWtsQ0t2bkF3Q2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNTk2CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjUuZXhlCmFIUkxlQnFkWnRqUjBod09LRHkyUGE3djNPSnJ0Q21hOGRGZW4zdU9yeThXRlBTbUljcDdocEVlaWNhTXlMNFpKWTdvVkNZTldHL2ZEUU5ob3JsZkN3PT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.6.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREZWais2RVd2UWJPb0VFSDdjc3Z4WjU0WmdDOWV6WFJMMTlBRVhESHhlVVQ0UHBYVE9RZmJCU2tWL2RaRndpOGY4SG5LMnRlQkVpSGRaUDFMSE5sTUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI5MDU0CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjYuZXhlCnNrYkRuK0FiSXRMQ3loVFNieWhVaUg4N1Z6MmFBVjNBQWZZOEFQbDY1Z3BZc2lZOEJmNDd2YUZaN1pEWC8wQUZhYUtab0dkN3ZNUkR5Mk5zUTh4UUJBPT0K"
     }
   }
 }
