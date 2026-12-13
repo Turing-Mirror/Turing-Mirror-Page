@@ -1,11 +1,11 @@
 {
-  "version": "1.1.6",
-  "notes": "审核页的投稿、举报和认领工作台按窗口剩余高度填满页面，不再出现页面和工作台同时滚动。",
-  "pub_date": "2026-12-13T02:31:26Z",
+  "version": "1.1.7",
+  "notes": "设置页改用与 RVC Fabric 一致的布局：页面标题、设置搜索和分类筛选，内容居中显示。\n设置页新增致谢分类。\n开关类设置改为单行显示，说明移入问号提示；「其他」页的说明同样移入问号提示。\n离开设置页后再返回，保留上次所在的分类。",
+  "pub_date": "2026-12-13T07:45:31Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.6.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREZWais2RVd2UWJPb0VFSDdjc3Z4WjU0WmdDOWV6WFJMMTlBRVhESHhlVVQ0UHBYVE9RZmJCU2tWL2RaRndpOGY4SG5LMnRlQkVpSGRaUDFMSE5sTUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI5MDU0CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjYuZXhlCnNrYkRuK0FiSXRMQ3loVFNieWhVaUg4N1Z6MmFBVjNBQWZZOEFQbDY1Z3BZc2lZOEJmNDd2YUZaN1pEWC8wQUZhYUtab0dkN3ZNUkR5Mk5zUTh4UUJBPT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.7.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRFA0UFExUzJWbmV4NWRPZzFZbi9oYXY2bUUwYXpyUWRFRDJUakNJSzV0SFl1T0wwa0xnMTVBNUVPcG9BL3MvRTFNcmpsMnVtWjNaZDZCMWJvQ01hcndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ3ODg5CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjcuZXhlCnJ0SkpidEVSWDZjd3hiNXBxd0pUaTZEL1U4RE9BNE5ZeUVMaG1oM3gvZitKcGJPMEd1d1ZYWkU3TVpDb1Z6NmlvU2RwYkhobmNwNXJ2bVlkQkIwMEJ3PT0K"
     }
   }
 }
