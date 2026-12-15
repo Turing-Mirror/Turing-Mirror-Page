@@ -1,11 +1,11 @@
 {
-  "version": "1.1.8",
-  "notes": "「其他」页的 OpenAI 兼容接口和局域网访问开关、合成页的超采样开关改为单行开关，不再显示开启状态文字。\n「其他」页局域网添加设备和 Vulkan 缓存的说明移入问号提示。",
-  "pub_date": "2026-12-13T10:05:47Z",
+  "version": "1.1.9",
+  "notes": "更新服务优化。",
+  "pub_date": "2026-12-15T08:04:58Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.8.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREE2M01uV3ZVSG96dDBUc05vTnFqNXdKcmc1RHV5R0cwZ25NZXRoeEY5NTlXSUMwL1RleU40enNNSzkrWkdxayt0RHZRRmdlSjVHUEl6ek9lVDh4clFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2MzEyCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjguZXhlCkhOTXh3VFpoZ1BMVzBWZ3p3WjMycHJxU2Q0ZCtZVXgzS0lUeGV5UmRBbzkvZkttRnFqRmlXZmZKK3JLOWgrL0pNeGZnaW4vREY1eXo2VWFISXBaOUJnPT0K"
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.9.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREFoaGFVbUs3d2FDN2ovOFV4dTdQaTc5NlZBd0tlc0xzUlJwQW55QVdEKzVleTl0YlRSa1FkamxWUkVJYlZYd0pWWUZocnlKNks5eDFJZE9DL3pYMHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxNjI5CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjkuZXhlCkppTWdTb0ZZdVJyTXZjTUZCYkVZSXQxbk9JNFV1M09HdUkzM0g3V2FOUU1wd3JSdUFCWTIzYjBtRlREYUFSVFRnL1FlcGxTT1JRNUtScTRKWGxlcUF3PT0K"
     }
   }
 }

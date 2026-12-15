@@ -8,26 +8,26 @@
   ],
   "note": "由 scripts/build_catalog.py 从 catalog/sources.json 编译，勿手改",
   "app": {
-    "name": "GPT-SoVITS-Fabric-Setup-1.1.8.exe",
-    "version": "1.1.8",
+    "name": "GPT-SoVITS-Fabric-Setup-1.1.9.exe",
+    "version": "1.1.9",
     "channel": "release",
-    "size_bytes": 27584717,
-    "sha256": "1c97b37c504d310693b6fec3d62627e130f4ee96d0bcf748411fdfd36ddc4665",
+    "size_bytes": 27561941,
+    "sha256": "9040050e90985748f96a20e3d9e26ff25b61088b7cbc0ff3932db2143590c857",
     "urls": [
-      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.8.exe"
+      "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.9.exe"
     ],
     "gui": {
       "package_type": "full_package",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "kind": "exe",
-      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.8.exe",
-      "sha256": "1c97b37c504d310693b6fec3d62627e130f4ee96d0bcf748411fdfd36ddc4665",
-      "size_bytes": 27584717,
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREE2M01uV3ZVSG96dDBUc05vTnFqNXdKcmc1RHV5R0cwZ25NZXRoeEY5NTlXSUMwL1RleU40enNNSzkrWkdxayt0RHZRRmdlSjVHUEl6ek9lVDh4clFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2MzEyCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjguZXhlCkhOTXh3VFpoZ1BMVzBWZ3p3WjMycHJxU2Q0ZCtZVXgzS0lUeGV5UmRBbzkvZkttRnFqRmlXZmZKK3JLOWgrL0pNeGZnaW4vREY1eXo2VWFISXBaOUJnPT0K",
-      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.8\",\"package_type\":\"full_package\",\"sha256\":\"1c97b37c504d310693b6fec3d62627e130f4ee96d0bcf748411fdfd36ddc4665\",\"min_app_version\":\"0.0.0\"}\n",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREM2WGUzMHh3M1FUam9VQlZCQmtFZ2s5QmovaHVXWG9YRWdPU2trL05icUk4S1lUbjQ2T1NINkJXWmQySERwakpHNzV1bml2cUFreHF3Y3Y5SWQ0eEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2MzEyCWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjguZXhlLm1hbmlmZXN0Lmpzb24KbXU1VERKajNhMkYzdk1KQmlJLzBQU1FmSlZra3A0OW1KQ3AvNXltWnJXR3RqYUZLTGZlcFI0VUs5TGxVSkM1alJtMVF4Y28xd0dMTTY4S2VmZ2NJRGc9PQo=",
+      "url": "https://cdn.turingmirror.com/f/gpt-sovits-fabric/GPT-SoVITS-Fabric-Setup-1.1.9.exe",
+      "sha256": "9040050e90985748f96a20e3d9e26ff25b61088b7cbc0ff3932db2143590c857",
+      "size_bytes": 27561941,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjREFoaGFVbUs3d2FDN2ovOFV4dTdQaTc5NlZBd0tlc0xzUlJwQW55QVdEKzVleTl0YlRSa1FkamxWUkVJYlZYd0pWWUZocnlKNks5eDFJZE9DL3pYMHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxNjI5CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjkuZXhlCkppTWdTb0ZZdVJyTXZjTUZCYkVZSXQxbk9JNFV1M09HdUkzM0g3V2FOUU1wd3JSdUFCWTIzYjBtRlREYUFSVFRnL1FlcGxTT1JRNUtScTRKWGxlcUF3PT0K",
+      "signed_manifest": "{\"product\":\"com.turingmirror.gptsovitsfabric\",\"version\":\"1.1.9\",\"package_type\":\"full_package\",\"sha256\":\"9040050e90985748f96a20e3d9e26ff25b61088b7cbc0ff3932db2143590c857\",\"min_app_version\":\"0.0.0\"}\n",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNHJLSTh0ZXRjRExHY3N1TXdhUGVNcS9Oa09meGxoRjVQOTZKZlo0aFV2NnhwQWxLWml1Qk1zTndjVlBmTFNvaHQ3alg1dmtIK0ozM1NZRjdRbHNwSGNRcVljMS96K1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxNjI5CWZpbGU6R1BULVNvVklUUy1GYWJyaWMtU2V0dXAtMS4xLjkuZXhlLm1hbmlmZXN0Lmpzb24Kdk1DWlJPNmk1SnlobGdFUFAzRjNJdG1jeU9mUWxqanY1cys5MHM1ZUZNVjhvQkZweWY5SFFEZER2TWZWSmtKTmsrTFd2NGpmYys4YVpxR1R0QTgxQnc9PQo=",
       "min_app_version": "0.0.0",
-      "notes": "「其他」页的 OpenAI 兼容接口和局域网访问开关、合成页的超采样开关改为单行开关，不再显示开启状态文字。\n「其他」页局域网添加设备和 Vulkan 缓存的说明移入问号提示。"
+      "notes": "更新服务优化。"
     }
   },
   "engine_core": {

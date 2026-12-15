@@ -1,19 +1,19 @@
 {
   "app": {
-    "version": "1.9.8",
+    "version": "1.9.9",
     "channel": "stable",
     "gui": {
       "package_type": "full_package",
-      "version": "1.9.8",
+      "version": "1.9.9",
       "kind": "exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVJRMWNFOVZ4MENVbUhQTFZUSnJuSzh2TExJNDlVajlud2NFeENRZVl6b1UxclAxUEJXMlZta0RJdDk3M3laYjh4Ty9XaXk5TXkwamVJQTRQVm1ablFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ3ODcwCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuOC5leGUKTjhGVnRmbXlvTjZuQUVhbFZocnVQRSs3UlZicEgrVmk2SURXakNvTmI5ZFVjN0tYQXJxMzdFc2FBeGY3SEVKcVB5dHF1b0ZXNnh4M2RneUxucHpTQUE9PQo=",
-      "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.8\",\"package_type\":\"full_package\",\"sha256\":\"9e6d1670041851eb872da6e9e9c31574165bf3d19223c4a79113ea6cbcfbb3a0\",\"min_app_version\":\"0.0.0\"}",
-      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWNjeVZISmtxU0JYV25EbjA2QzVNN29RZGlmZjdLOWIxSGJRbXVyZ2NDS2V6a3JkRWwzWTNmdE5BRzQ0anFXMnlBbG1FckkyMUhmUERPZ202dkQrWGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ3ODcxCWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuOC5leGUubWFuaWZlc3QuanNvbgo2Y0IremdMdnF1MlpqOGdEbkoyZVptejNuSktZY2UyZnJLbWM3NU0vbExQY2lMQjJLZFZMalV4MURhL2NEKzJiMTdZS1pLbFhhZDd3SHIxL0lCOUhEdz09Cg==",
-      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.8.exe",
-      "sha256": "9e6d1670041851eb872da6e9e9c31574165bf3d19223c4a79113ea6cbcfbb3a0",
-      "size_bytes": 26982549,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MVh0YlUwbFQycERsTGw1UTZjdTIyNmtUeCtFei9wbDgwQUswR2hLTjdkdFE1VFE5dnAvb2p3SWtSNDRFOU16c3dzajZ3eUUxRndMY0RsNmtvWU8zK2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxODY3CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuOS5leGUKM3lScEFJdjY1eExhRzE0S1ppeDNPWjNXQ0JCMkVoRmV1MlNZazljSlltdWJOZVIzK0JIWEV5TDF5OFdERlNXRElSZnloT2Nob1FyYmE1TFplZGcxQUE9PQo=",
+      "signed_manifest": "{\"product\":\"rvc-fabric\",\"version\":\"1.9.9\",\"package_type\":\"full_package\",\"sha256\":\"f5c0d7f7cb675955827e544f4d46b9cbad17ee0f3b6f4786aeb98b8ff270801d\",\"min_app_version\":\"0.0.0\"}",
+      "manifest_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc0RWbTU5UHd6MWRiNVZNTFVBUW9wZ0U0UERaUUMwSWkzMytlZEdZWm9nVTNyWHdsc0VtWjBleHUrcmp6RjJveXYzY0dVY0RHQzRYUGFDTW1zdmkvdng2TmhRdlMxUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxODY4CWZpbGU6UlZDLUZhYnJpYy1TZXR1cC0xLjkuOS5leGUubWFuaWZlc3QuanNvbgpzKzFBbWF1TVFQdVBtUXdXcUhNakRZZGdYQnpLc2ZrNERDL1BiaTdNZ3ErTFRvWmtadnlzMlEzTDZhUDd1RC9BTHN3bm5jOFJEdForZk5tR041aTNEZz09Cg==",
+      "url": "https://cdn.turingmirror.com/f/rvc-fabric/RVC-Fabric-Setup-1.9.9.exe",
+      "sha256": "f5c0d7f7cb675955827e544f4d46b9cbad17ee0f3b6f4786aeb98b8ff270801d",
+      "size_bytes": 26978024,
       "min_app_version": "0.0.0",
-      "notes": "设置页搜索没有匹配项时，显示无匹配提示。"
+      "notes": "更新服务优化。"
     }
   }
 }
